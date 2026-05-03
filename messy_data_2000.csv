@@ -1,0 +1,2021 @@
+Id,name,join date,salary,active,department,score
+1,Charlie Garcia,2018-04-02,137660.0,yes,sales,0.414613242267714
+2,Kelly Miller,2020-12-21,112550.0,N,Sales,41.87063402028374
+3,Jane Lopez,2017-08-20,74174.0,,Legal,97.8
+4,  Alice Williams  ,2015-06-29,65706.0,N,Finance,95.1
+5,  Sam Lopez  ,2023-03-29,140484.0,N,Sales,96.8
+6,  Jack Martin  ,2022-04-01,76740.0,True,Marketing,66.7
+7,Mila Davis,2015-09-19,144428.0,yes,Sales,51.1
+8,Jack Jackson,2023-09-25,102842.0,False,IT,73.6
+9,Alice Taylor,2022-06-14,-2281.0,Yes,Engineering,59.2
+10,EVE GARCIA,2018.04.28,47827.0,,Marketing,58.3
+11,GRACE MOORE,2019-07-12,129506.0,No,Legal,66.7
+12,Alice Martin,2016-09-14,49819.0,False,finance,50.5
+13,Jack Smith,05/21/2020,114582.0,No,IT,74.0
+14,Charlie Williams,2024.10.23,70983.0,No,Legal,52.0
+15,Ivy Martinez,2023-01-25,,True,Sales,65.0
+16,Frank Johnson,2021-08-20,56183.0,False,Sales,56.7
+17,ivy taylor,02/24/2015,67189.0,Y,IT,95.7
+18,John Brown,2022-04-19,103912.0,True,Engineering,76.9
+19,Bob Martin,2019-08-02,94498.0,,Customer Support,57.2
+20,Eve Martinez,2016-12-17,65092.0,N,  Engineering  ,85.39398929954355
+21,Rose Thomas,2017-02-07,61502.0,Y,Engineering,64.9
+22,GRACE SMITH,10/28/2019,96597.0,Yes,  IT  ,75.7
+23,  Rose Jackson  ,2019-10-04,48945.0,No,Engineering,74.1
+24,  Kelly Garcia  ,2018-10-22,-398.0,False,finance,57.5
+25,LIAM SMITH,2020-06-18,103127.0,No,IT,87.4
+26,  Noah Moore  ,2023-04-28,123126.0,False,engineering,70.4
+27,QUINN TAYLOR,2022-02-20,59672.0,No,IT,55.3
+28,Olivia Garcia,2021.02.27,138946.0,No,legal,96.6
+29,Alice Davis,2022-11-24,64136.0,False,IT,92.1
+30,Grace Jones,09/26/2019,49652.0,Y,HR,83.2
+31,BOB THOMAS,10/14/2023,72697.0,True,  Customer Support  ,75.9
+32,Olivia Jackson,2022-03-10,47228.0,N,HR,54.3
+33,Eve Davis,01/12/2016,52629.0,N,Customer Support,76.5
+34,Bob Thomas,2016.02.09,106973.0,True,customer support,62.40659545740209
+35,  Kelly Garcia  ,01/08/2015,79098.0,No,Marketing,61.5
+36,LIAM WILLIAMS,2015-03-09,67480.0,yes,  Customer Support  ,75.1
+37,Ivy Moore,05/21/2019,88446.0,True,Finance,67.9
+38,Rose Moore,2017-02-19,85063.0,Yes,Marketing,76.0
+39,Charlie Anderson,2022-04-28,103894.0,yes,Customer Support,61.8
+40,Bob Martin,2015-04-03,71118.0,Yes,Engineering,69.9
+41,Noah Rodriguez,07/03/2016,142239.0,False,Marketing,67.6
+42,Noah Moore,2020.08.16,118291.0,yes,IT,74.6
+43,Grace Martinez,2015-07-31,145972.0,yes,engineering,76.8
+44,Bob Taylor,2018-08-29,113589.0,yes,IT,66.1
+45,John Lopez,2016-07-20,118825.0,Yes,  Marketing  ,80.2
+82,Bob Johnson,2024-06-19,80134.0,No,Legal,87.2
+47,Quinn Lopez,09/08/2016,71864.0,,Legal,78.3
+48,Kelly Gonzalez,03/09/2022,98606.0,,Finance,93.3
+49,bob wilson,2020-02-25,58873.0,N,  Marketing  ,63.9
+50,Bob Brown,2021-08-13,84633.0,,Sales,
+51,alice rodriguez,2023-07-03,145445.0,No,hr,98.6
+52,Henry Anderson,2015-04-28,141410.0,False,Engineering,77.7
+53,Grace Gonzalez,2019-01-19,,True,Finance,76.9
+54,NOAH BROWN,2017-06-14,51873.0,N,Sales,88.6
+55,Paul Hernandez,2024-04-07,58130.0,,HR,96.7
+56,Mila Miller,2020-09-24,-84.0,Yes,  IT  ,73.4
+57,Bob Moore,2019-09-09,112766.0,No,legal,74.8
+58,  Charlie Miller  ,2018-02-14,49095.0,yes,Engineering,87.5
+59,Noah Gonzalez,07/04/2024,95219.0,No,Sales,86.56248148825637
+60,Liam Anderson,2020-10-29,45970.0,Yes,HR,96.8
+61,Jane Brown,2015-11-05,-3001.0,True,  Marketing  ,89.6
+62,EVE DAVIS,,78777.0,No,Marketing,81.9
+63,Paul Moore,2024-01-31,70682.0,yes,  HR  ,64.7
+64,Ivy Hernandez,2022.04.19,140982.0,Y,IT,57.8
+65,Kelly Lopez,2019.09.21,62410.0,yes,hr,97.9
+66,paul garcia,2016-01-28,,False,Engineering,61.6
+67,  Sam Williams  ,04/24/2022,118792.0,True,Customer Support,71.9
+96,paul wilson,2016-11-28,55849.0,Yes,Finance,90.4
+69,John Jones,2021-04-15,134597.0,yes,hr,53.6
+70,Alice Garcia,2018-01-04,106842.0,Yes,HR,97.2
+71,Noah Davis,2015-07-08,124646.0,No,Customer Support,81.3
+72,Olivia Davis,2016-07-01,84493.0,Yes,Marketing,94.1
+73,Charlie Wilson,2023-05-10,61223.0,True,customer support,89.3
+74,Charlie Moore,2019-04-22,79134.0,Yes,Customer Support,68.6
+75,LIAM HERNANDEZ,2024-06-04,48986.0,N,IT,53.8
+76,  Jack Rodriguez  ,2019-05-04,65315.0,N,marketing,69.8
+77,Quinn Moore,2015-12-16,144419.0,N,Legal,61.1
+78,  Noah Wilson  ,2018-11-23,146004.0,Yes,  Legal  ,93.0
+79,Kelly Miller,2024-07-27,49752.0,No,engineering,72.2
+80,Sam Anderson,2024-03-10,49941.0,No,Sales,53.2
+81,Sam Thomas,2021-01-04,87587.0,Y,Finance,96.6
+82,Olivia Thomas,2020-12-24,108332.0,No,Sales,51.5
+83,Grace Martin,,134675.0,N,Finance,79.9
+84,Sam Wilson,2020-07-15,140156.0,True,Legal,81.3
+85,Grace Anderson,09/12/2016,131570.0,yes,Marketing,87.3
+86,Sam Smith,2024-04-27,52351.0,yes,IT,72.9
+87,Alice Thomas,2019-11-20,134568.0,False,marketing,87.5
+88,Alice Anderson,2022-08-05,128914.0,N,  Engineering  ,85.6
+89,MILA JACKSON,2020-02-16,126998.0,True,HR,94.0
+90,Eve Martinez,2016-06-25,102418.0,No,IT,77.8
+91,Frank Miller,05/01/2019,,N,Customer Support,73.4
+92,Jane Moore,2019-03-29,90410.0,No,Marketing,61.0
+93,Liam Williams,2024-02-05,118532.0,,hr,65.1
+94,bob davis,2024.06.13,49621.0,N,engineering,66.5
+95,Olivia Rodriguez,09/05/2016,58128.0,No,Finance,45.80774370206282
+96,OLIVIA MARTINEZ,2023-10-23,109481.0,No,IT,67.5
+97,Jane Garcia,2016-05-06,142070.0,False,HR,84.0
+98,Quinn Martin,2017-06-04,135084.0,Yes,Finance,90.6
+99,Ivy Gonzalez,2023-04-08,55452.0,No,Engineering,77.8
+100,Jane Davis,2019-07-11,121463.0,,  HR  ,81.5
+101,Noah Martin,,115312.0,N,IT,89.8
+102,Mila Taylor,2015-10-23,91810.0,,IT,63.1
+103,FRANK WILLIAMS,2022-09-19,122285.0,Yes,Sales,71.2
+104,rose hernandez,2017-07-26,77869.0,,Marketing,52.8
+105,Jack Martinez,2018-01-15,143224.0,Y,Engineering,
+106,  Frank Johnson  ,2016-03-22,78949.0,True,Finance,55.5
+107,Mila Wilson,2023-12-17,116576.0,False,Customer Support,69.6
+108,  Paul Rodriguez  ,2018-11-17,76480.0,Yes,Sales,68.3
+109,Ivy Taylor,2019-10-08,73042.0,No,Finance,56.2
+110,Jane Thomas,01/07/2021,71288.0,Y,it,90.7
+111,eve wilson,2022-02-21,66418.0,Yes,Marketing,52.7
+112,John Miller,2019-01-11,98801.0,No,Customer Support,55.0
+113,Kelly Taylor,2018-12-15,77110.0,yes,Legal,75.7
+114,grace martinez,03/04/2015,102559.0,Y,Legal,94.3
+115,  Paul Martinez  ,2024-04-13,107176.0,Y,sales,81.7
+116,Frank Taylor,10/03/2019,64820.0,yes,Sales,82.4
+117,Paul Jones,2015-08-11,107741.0,No,Legal,95.3
+118,Quinn Jackson,2019-03-06,79552.0,N,  Sales  ,64.7
+119,Grace Thomas,2023.08.17,105201.0,No,Marketing,91.8
+120,john anderson,2023-07-18,140950.0,Yes,Customer Support,141.37270129446136
+121,JOHN MOORE,2021-10-31,82999.0,N,HR,58.8
+122,Alice Johnson,2015.04.14,108058.0,yes,  HR  ,51.3
+123,Quinn Martin,07/24/2021,61663.0,Y,Sales,85.8
+124,Liam Jackson,05/06/2021,94806.0,yes,  Marketing  ,73.9
+125,Grace Williams,2018-09-03,75104.0,No,Engineering,94.0
+126,Henry Williams,2021-12-07,136916.0,Y,Legal,90.7
+127,Olivia Brown,,47453.0,True,IT,69.2
+128,Ivy Gonzalez,2024-05-28,142051.0,No,Sales,54.8
+129,Alice Gonzalez,2019-09-23,-1998.0,True,Customer Support,
+130,Henry Anderson,01/15/2023,55796.0,No,  Legal  ,95.6
+131,Jane Hernandez,2024.08.03,109448.0,,IT,72.3
+132,Henry Martin,2018-07-31,85649.0,N,Engineering,86.3
+133,  Eve Thomas  ,2016-08-29,105308.0,No,Finance,73.7
+134,paul johnson,11/24/2022,63778.0,True,Sales,96.8
+135,Sam Anderson,2023-04-14,111311.0,No,Sales,51.0
+136,Noah Gonzalez,2015.06.10,65887.0,Yes,Customer Support,57.4
+90,John Martin,2023-02-26,126227.0,yes,Marketing,15.221060847145617
+138,John Gonzalez,2024-10-01,49361.0,Yes,customer support,97.8
+139,  Paul Garcia  ,2016-03-06,89803.0,True,IT,58.5
+140,Jane Brown,2023-01-23,67710.0,yes,HR,88.5
+141,Noah Lopez,09/23/2020,148047.0,Yes,  Engineering  ,51.0
+142,bob garcia,02/24/2015,91533.0,True,Engineering,65.2
+143,Alice Thomas,2018-07-09,,False,sales,124.48536226622159
+144,Mila Anderson,2017-10-05,87743.0,No,Sales,63.6
+145,Alice Johnson,2019-06-06,5000000.0,Y,IT,74.1
+146,Ivy Hernandez,2016-09-09,117532.0,No,HR,88.2
+147,Frank Jones,2017-03-21,128965.0,Y,Marketing,90.6
+148,  Henry Johnson  ,,102952.0,Yes,Engineering,91.8
+149,John Brown,04/21/2021,82262.0,Y,  Finance  ,90.8
+150,Kelly Rodriguez,2018-11-23,51872.0,Y,HR,52.2
+151,Alice Brown,2018-09-08,123174.0,N,IT,91.9
+152,Alice Miller,,5000000.0,True,Customer Support,96.9
+153,Frank Hernandez,,78200.0,Yes,IT,62.5
+154,Ivy Lopez,2020-10-22,81939.0,yes,Marketing,92.7
+155,Alice Jackson,2022.05.27,5000000.0,yes,Legal,71.2
+156,Liam Smith,02/14/2024,50236.0,No,Sales,84.7
+157,Noah Anderson,2021-07-06,102030.0,Yes,marketing,96.1
+158,Alice Anderson,2015-07-01,87331.0,False,Legal,56.3
+159,frank taylor,2021-09-01,84895.0,Yes,IT,27.069071515336283
+160,grace gonzalez,2018-06-19,66310.0,False,Sales,65.3
+161,Alice Taylor,2016-02-25,109049.0,,Marketing,58.6
+162,Ivy Davis,2015-11-22,98684.0,True,Engineering,54.89542746163188
+163,  Eve Miller  ,12/28/2023,69786.0,Y,Sales,55.6
+164,Henry Taylor,2022-01-27,101974.0,False,HR,64.6
+165,Jack Jones,11/14/2019,-2970.0,True,hr,
+166,Ivy Hernandez,2019-03-13,98214.0,,Marketing,88.5
+20,EVE JACKSON,11/15/2016,129222.0,True,finance,78.0
+168,Liam Martin,2020-12-28,66986.0,Y,Customer Support,82.2
+169,OLIVIA HERNANDEZ,2016-07-12,,,marketing,59.3
+170,Mila Miller,2024-04-02,71606.0,,IT,74.7
+171,henry thomas,2019-08-28,69878.0,False,Customer Support,123.02466319229006
+172,Frank Wilson,05/30/2021,123357.0,N,HR,91.9
+173,jack martinez,2023.02.03,47493.0,yes,HR,76.9
+174,JANE JONES,2020-08-27,72072.0,False,sales,
+175,Frank Lopez,2019-10-31,120943.0,N,Marketing,88.2
+176,Eve Martin,2023-09-06,58515.0,Y,Finance,132.90082499545616
+177,JANE SMITH,2023-08-16,50869.0,Y,Finance,86.1
+178,Ivy Johnson,2019-12-09,5000000.0,yes,IT,52.8
+179,Olivia Jackson,2024-02-09,56580.0,No,HR,83.5
+180,  John Anderson  ,2015.06.06,46382.0,Y,  Customer Support  ,55.8
+181,Jack Rodriguez,09/01/2021,72038.0,,marketing,93.8
+182,Alice Garcia,2023.09.22,60186.0,,Sales,96.9
+183,Eve Rodriguez,2020-04-22,85250.0,N,sales,79.3
+184,Paul Martin,2016-01-02,98422.0,True,Marketing,73.3
+185,Charlie Brown,2019-05-03,72020.0,True,Engineering,62.2
+186,Noah Martin,2015.11.16,111003.0,Y,Finance,96.1
+187,  Liam Davis  ,invalid_date,138565.0,yes,finance,97.6
+188,Eve Rodriguez,2024-10-26,-1686.0,True,Finance,
+189,Olivia Martinez,2023.07.16,121610.0,yes,HR,98.4
+190,Eve Thomas,2022-07-17,73412.0,Y,customer support,71.9
+191,Kelly Rodriguez,04/06/2016,53350.0,True,Customer Support,54.9
+192,Noah Jones,2017-07-18,106743.0,Yes,  Customer Support  ,71.7
+193,Sam Miller,2019-10-31,82632.0,Y,hr,78.0
+194,Henry Miller,2022-05-20,129583.0,Yes,finance,91.2
+195,Quinn Moore,2018.11.27,5000000.0,True,HR,88.9
+196,sam williams,2024-12-13,149878.0,False,Legal,73.8
+197,bob taylor,2021-12-30,113026.0,True,Legal,
+198,ivy jones,,82251.0,Yes,Finance,87.1
+199,Eve Taylor,2020.11.04,,N,finance,50.8
+33,Bob Moore,2021-02-07,54399.0,yes,HR,74.6
+201,Charlie Wilson,2016-10-17,91712.0,,it,85.4
+202,John Anderson,,,No,Customer Support,83.3
+203,Bob Williams,01/10/2019,,yes,marketing,79.8
+204,  Bob Davis  ,2021-04-04,84947.0,False,  IT  ,74.8
+205,  Ivy Smith  ,03/20/2019,113269.0,False,Legal,62.7
+206,kelly thomas,,119682.0,No,Customer Support,50.0
+207,Mila Jackson,2020.06.13,71032.0,,Marketing,75.7
+208,Kelly Hernandez,2015-03-24,140394.0,False,  Sales  ,95.8
+209,Frank Jackson,09/15/2018,72115.0,Y,it,97.0
+210,Eve Gonzalez,12/04/2021,92085.0,False,Customer Support,62.4
+211,mila moore,2023-08-24,132372.0,N,Legal,59.8
+212,Grace Lopez,2022-05-22,109823.0,,  Finance  ,87.2
+213,CHARLIE JACKSON,09/15/2020,94585.0,Y,Marketing,70.7
+214,EVE GONZALEZ,2024.11.02,143831.0,Yes,HR,64.0
+215,Alice Miller,11/25/2017,75945.0,yes,finance,80.1
+216,GRACE MILLER,2016-06-04,96438.0,No,HR,91.2
+217,Kelly Thomas,2016.12.31,96536.0,No,  HR  ,82.9
+218,Liam Lopez,2024-04-09,64827.0,No,Legal,53.9
+219,Olivia Gonzalez,2015-01-08,94587.0,,Engineering,51.6
+220,grace miller,2017-07-20,81927.0,No,Customer Support,119.19232575249886
+221,Jane Rodriguez,2022-10-03,64371.0,False,HR,78.8
+222,jack taylor,2018-08-19,50838.0,Yes,Engineering,62.5
+223,Quinn Johnson,2017-07-07,87357.0,Y,Sales,66.0
+224,Kelly Davis,2015-07-09,138608.0,Y,hr,97.3610893141447
+225,Quinn Jackson,2015-10-10,68991.0,No,Customer Support,98.5
+226,JACK THOMAS,2023-02-09,139730.0,False,marketing,82.4
+227,OLIVIA THOMAS,2019-10-30,105912.0,False,Marketing,134.90660035861458
+228,  Sam Jackson  ,2024-09-20,-1304.0,N,marketing,79.8
+229,  Charlie Davis  ,2018-07-03,74887.0,No,it,141.13122772407516
+230,LIAM JONES,2018-04-15,94308.0,True,sales,66.7
+231,Jane Wilson,2018-08-29,49945.0,No,legal,87.3
+232,Kelly Moore,08/19/2019,90304.0,Y,Marketing,144.17518470442872
+233,liam jackson,2015.10.24,83871.0,yes,Customer Support,54.4
+88,  Alice Lopez  ,2015-04-08,147590.0,False,HR,84.4
+235,Henry Williams,2024-11-25,45613.0,Yes,marketing,71.5
+236,Henry Jackson,2018-04-26,113031.0,Y,Finance,93.4
+237,Kelly Smith,2016-07-10,140754.0,,Sales,91.8
+238,Noah Miller,2024-05-03,,No,legal,88.3
+239,Henry Hernandez,08/02/2018,73121.0,True,Finance,58.8
+240,Frank Wilson,2023-02-09,119357.0,Yes,Legal,98.1
+241,Grace Martinez,2015-01-03,117934.0,No,engineering,80.6
+242,Henry Hernandez,2023-09-02,78018.0,yes,  HR  ,75.1
+36,  Jack Hernandez  ,2018-02-06,134673.0,N,Engineering,71.2
+244,Grace Davis,2020-07-13,78923.0,No,it,81.6
+245,Rose Johnson,2018-07-20,133766.0,Y,marketing,89.8
+246,Eve Williams,02/12/2015,103974.0,,finance,89.1
+247,Kelly Lopez,,79875.0,No,Finance,116.36065054035274
+248,Quinn Smith,2023-01-03,101927.0,N,Finance,81.8
+249,frank gonzalez,2019-11-16,140345.0,No,IT,90.4
+250,Liam Gonzalez,2024-09-01,110653.0,Y,Marketing,56.2
+251,Jack Rodriguez,2021-04-15,72386.0,N,customer support,87.7
+252,Jack Rodriguez,invalid_date,65980.0,Yes,it,54.9
+253,Grace Davis,,58114.0,,Marketing,71.6
+254,  John Hernandez  ,2022-01-15,119458.0,True,Legal,72.5
+255,Paul Rodriguez,2017.08.05,146068.0,,customer support,62.7
+256,Rose Lopez,2018-11-04,97686.0,Y,customer support,69.0
+257,Kelly Brown,2019-10-14,145238.0,Y,finance,62.3
+258,IVY THOMAS,2021-02-21,99566.0,Y,Customer Support,54.2
+259,Alice Brown,2021-01-26,53763.0,Y,Marketing,74.3
+260,PAUL LOPEZ,04/02/2023,94456.0,True,Legal,62.0
+261,Rose Miller,2015-11-28,122253.0,N,sales,69.5
+262,Paul Jones,2015-07-25,71460.0,yes,Customer Support,59.6
+263,Ivy Jackson,2017.09.28,136166.0,True,  IT  ,103.40405358647214
+264,John Hernandez,2020-03-14,143018.0,yes,Engineering,54.5
+265,Henry Taylor,02/27/2018,107547.0,yes,marketing,55.8
+266,eve brown,2015-06-15,100279.0,yes,sales,73.4
+267,Jack Gonzalez,12/06/2024,46723.0,,Marketing,71.2
+268,Frank Smith,2017-06-07,85288.0,No,Marketing,
+269,Jane Rodriguez,2018-08-24,91411.0,,Engineering,92.4
+270,Alice Rodriguez,2022-08-27,55979.0,False,Finance,68.8
+271,Charlie Williams,2019-04-23,54348.0,Yes,IT,72.7
+272,Ivy Smith,2022-08-03,134706.0,True,Customer Support,
+273,KELLY GARCIA,02/17/2020,140887.0,False,engineering,50.1
+274,Liam Lopez,2017-11-24,71576.0,Yes,Sales,72.8
+275,Frank Johnson,2023-02-04,86464.0,N,engineering,66.3
+276,Ivy Jones,2023-01-05,144646.0,Y,Sales,80.2
+277,JANE RODRIGUEZ,2021-04-18,5000000.0,N,finance,98.5
+278,Charlie Jones,invalid_date,74302.0,True,Marketing,82.9
+279,Sam Jones,2023-02-28,127216.0,Y,finance,71.1
+280,John Miller,2022-11-05,118492.0,No,  Engineering  ,61.8
+281,Charlie Lopez,2017-09-05,63509.0,No,HR,59.9
+282,Charlie Thomas,2019-05-18,110296.0,Y,Marketing,96.8
+283,CHARLIE MOORE,05/31/2020,92391.0,No,engineering,76.5
+284,grace hernandez,2023-11-20,5000000.0,False,Marketing,78.5
+285,John Thomas,06/13/2021,95630.0,N,HR,92.8
+286,Liam Miller,2015-03-10,144314.0,No,HR,88.2
+287,EVE TAYLOR,2020-10-08,57357.0,False,Marketing,79.5
+288,Grace Miller,2021.09.06,135533.0,Yes,IT,76.7
+289,Eve Garcia,2023-05-10,94268.0,,Customer Support,134.80445317148377
+290,Ivy Williams,2015.11.18,44096.0,Yes,engineering,91.8
+291,  Jack Rodriguez  ,2015-07-02,85871.0,yes,Engineering,90.1
+292,Charlie Miller,2023-07-26,97314.0,No,Engineering,142.77823596495625
+293,Noah Jones,2021-05-27,62364.0,N,HR,94.8
+294,HENRY SMITH,2023-10-21,106262.0,No,IT,51.5
+295,Rose Smith,2018.03.21,50276.0,N,hr,89.4
+296,Bob Wilson,2022-09-09,126237.0,,legal,86.47902120421045
+297,Paul Rodriguez,2021-01-26,92424.0,No,Customer Support,84.5
+298,Frank Smith,2024-11-01,125535.0,No,  Finance  ,95.3
+299,  Charlie Martin  ,2020-06-15,142764.0,No,IT,54.0
+300,Paul Wilson,2020-05-27,60587.0,No,  IT  ,78.7
+301,Charlie Johnson,2016.02.25,89958.0,True,HR,53.4
+302,IVY WILLIAMS,2017-01-27,56793.0,Yes,IT,4.966306343160499
+303,Liam Miller,09/14/2016,113232.0,No,Sales,107.71161905521907
+304,Jane Lopez,2021-02-17,107394.0,Y,Engineering,52.5
+305,ALICE MOORE,2024-05-16,142023.0,No,Sales,51.5
+306,rose smith,2021-12-11,140617.0,No,Legal,88.2
+307,Henry Lopez,invalid_date,-273.0,False,HR,83.9
+308,Henry Martin,11/09/2023,128593.0,N,Sales,92.9
+309,Frank Martin,2019-12-21,92571.0,,Legal,52.1
+310,Henry Smith,2016.06.03,106273.0,N,customer support,75.1
+311,Frank Hernandez,2023-12-11,67278.0,Y,Finance,71.6
+312,Ivy Hernandez,2016-06-05,121144.0,False,Customer Support,92.8
+313,charlie gonzalez,2017-08-06,85747.0,Y,Finance,69.7
+314,QUINN MARTINEZ,2018-12-05,113586.0,N,IT,57.5
+315,Kelly Moore,2018.03.14,73942.0,Y,Customer Support,98.8
+316,Noah Jackson,2017-01-30,-793.0,True,IT,72.1
+317,Ivy Williams,2024-07-24,65802.0,N,Marketing,72.1
+318,  Grace Brown  ,,111709.0,No,Legal,73.1
+319,  Sam Taylor  ,2021-01-26,95114.0,No,IT,50.4
+320,  Alice Hernandez  ,2019-08-14,79683.0,Y,HR,83.1
+321,Bob Martinez,2023-01-15,79290.0,Yes,IT,92.6
+322,liam jackson,2024-05-04,56612.0,No,sales,93.2
+323,  Henry Martinez  ,2016.06.25,71198.0,True,Marketing,74.0
+324,Paul Hernandez,2022-02-21,82195.0,yes,Marketing,66.6
+325,Paul Rodriguez,2018-05-15,98704.0,No,customer support,85.63028448943018
+326,noah brown,09/03/2018,137370.0,No,hr,94.4
+327,Quinn Moore,2017-09-17,100871.0,N,Finance,98.8
+328,JOHN LOPEZ,2018-02-26,148211.0,,engineering,56.2
+329,Frank Anderson,08/25/2024,89218.0,Yes,Sales,52.7
+330,  Grace Gonzalez  ,09/06/2018,84155.0,Y,Customer Support,78.1
+331,John Smith,2022-01-01,104630.0,True,hr,83.8
+332,  Liam Thomas  ,2019-02-15,50231.0,True,Customer Support,68.0
+333,Ivy Moore,2015-12-11,50418.0,Yes,HR,92.0
+334,Eve Williams,2020-03-04,57793.0,,Marketing,82.6
+335,Noah Davis,2023.08.27,-4077.0,False,Engineering,147.88047691521194
+336,Jack Wilson,11/14/2015,61099.0,N,it,78.5
+337,Olivia Smith,2020-04-22,91228.0,Y,Legal,60.7
+338,  Grace Moore  ,2017-10-13,88086.0,,Customer Support,81.6
+339,rose martin,2018-12-31,111507.0,Y,IT,64.9
+340,Noah Rodriguez,2022-05-27,60711.0,Yes,Marketing,84.4
+341,FRANK JONES,2022-06-06,50982.0,,it,52.5
+342,Liam Thomas,2018-07-15,100657.0,True,Customer Support,88.3
+343,Alice Rodriguez,,113030.0,Y,IT,74.7
+344,  Jane Miller  ,2015-06-21,146417.0,No,Legal,58.0
+345,Jane Johnson,,144572.0,,IT,82.2
+346,John Gonzalez,2017-06-13,129881.0,No,Marketing,64.0
+347,Mila Moore,04/14/2024,104527.0,No,HR,58.1
+348,Henry Williams,,102845.0,,Customer Support,97.8
+349,john davis,,84172.0,,Engineering,52.3
+350,Jane Moore,07/27/2021,139643.0,N,hr,96.3
+351,Jane Moore,invalid_date,63597.0,False,Legal,88.2
+352,Grace Martin,2019-03-02,78932.0,True,  Customer Support  ,67.7
+353,Jane Brown,2024-03-15,149071.0,Y,  Sales  ,67.7
+354,alice hernandez,2015-10-08,103775.0,yes,Marketing,79.8
+355,LIAM MARTIN,2016-06-21,104757.0,No,Customer Support,95.4
+356,Jack Johnson,2024-07-08,83750.0,No,Sales,129.69838840257702
+357,Rose Moore,2023-01-08,58390.0,True,Customer Support,57.5
+358,Frank Lopez,2023-01-10,142576.0,Yes,hr,80.96749482741019
+359,Rose Hernandez,2020-04-27,90232.0,Yes,Customer Support,90.0
+360,Olivia Thomas,2022-12-20,59207.0,Yes,Sales,70.3
+361,Paul Thomas,2017.02.09,121563.0,True,sales,77.8
+362,Eve Taylor,2015.08.17,124065.0,N,IT,83.8
+363,Mila Thomas,2016-08-03,64202.0,No,  HR  ,51.0
+364,  Jack Moore  ,2015.10.20,61622.0,False,HR,52.8
+365,Charlie Wilson,2019.03.19,76885.0,No,Marketing,68.8
+366,John Martinez,05/17/2018,96193.0,False,Engineering,85.3
+367,Jack Johnson,2015-05-22,67424.0,yes,engineering,91.2
+368,charlie martinez,,100218.0,,  Finance  ,69.0
+369,Charlie Davis,09/22/2024,46455.0,yes,Legal,84.4
+370,Paul Anderson,2020-06-24,67388.0,Y,Marketing,75.9
+371,  Paul Garcia  ,2018-03-04,130973.0,True,  Finance  ,84.2
+372,Frank Rodriguez,2016-05-19,123205.0,True,Marketing,73.1
+373,mila taylor,2015-09-09,112475.0,,IT,57.0
+374,  Liam Jackson  ,2022-03-02,148951.0,No,it,
+375,Kelly Moore,invalid_date,48322.0,True,hr,85.0
+376,Frank Miller,2020-10-18,80657.0,Yes,  Marketing  ,79.9
+377,mila smith,2024.06.20,144677.0,Yes,Engineering,96.1
+378,Eve Smith,2023-02-28,101453.0,No,Finance,61.6
+379,John Anderson,2022-07-24,120319.0,No,Customer Support,59.4
+380,Bob Moore,2015-11-10,135205.0,yes,it,66.4
+381,Jane Moore,06/08/2020,76483.0,No,marketing,56.0
+382,Charlie Davis,2020-02-26,56746.0,Yes,Sales,93.8
+383,John Garcia,invalid_date,146538.0,N,Marketing,45.88661777385423
+384,Kelly Hernandez,2016-06-25,5000000.0,,sales,93.2
+385,noah davis,09/28/2015,63580.0,False,legal,94.4
+386,  Liam Jackson  ,2024-06-22,132646.0,Yes,Finance,83.3
+387,rose martin,2015-07-09,114603.0,N,Finance,73.5
+388,Kelly Taylor,2020-12-20,47800.0,Y,sales,
+389,Ivy Anderson,2021-11-13,130902.0,True,hr,66.9
+390,Liam Lopez,2024-03-29,131288.0,,Legal,50.4
+391,  Rose Taylor  ,2022-03-15,138035.0,Y,IT,78.9
+392,Eve Smith,11/28/2023,103593.0,Yes,marketing,55.1
+393,Quinn Anderson,invalid_date,116783.0,yes,finance,127.7617940240079
+394,olivia garcia,2020-08-22,141686.0,Yes,Legal,74.9
+395,John Lopez,2020-01-14,99027.0,No,engineering,95.9
+396,Frank Smith,2023-09-06,45825.0,N,HR,86.0
+397,CHARLIE LOPEZ,2020-05-29,80086.0,No,Marketing,67.2
+398,Rose Miller,2024-11-21,102237.0,No,  Sales  ,51.2
+399,Henry Davis,,65120.0,Yes,IT,144.34037123825408
+400,Olivia Jackson,2018-01-15,147855.0,N,IT,98.4
+401,Ivy Anderson,2018-05-07,132831.0,N,Sales,82.7
+402,QUINN GONZALEZ,2016-08-28,69793.0,N,IT,75.5
+403,Bob Wilson,02/17/2017,123768.0,N,Customer Support,88.6
+404,Eve Davis,2022-06-13,90381.0,No,legal,61.2
+405,  Charlie Smith  ,09/21/2022,46671.0,Y,Marketing,70.0
+406,Grace Williams,03/13/2020,70480.0,True,Legal,75.0
+407,Jane Williams,2016.03.23,94440.0,N,Sales,89.0
+408,Grace Jones,2018-08-24,46950.0,True,Engineering,76.0
+409,Sam Jones,,123446.0,N,Legal,70.2
+410,Ivy Smith,invalid_date,131457.0,No,Sales,66.8
+411,sam jackson,2017-09-19,-2575.0,Y,Finance,59.0
+412,Charlie Gonzalez,2019-10-13,131277.0,Y,  IT  ,77.6
+413,Mila Brown,2017-09-30,119424.0,No,  Engineering  ,67.3
+414,QUINN WILLIAMS,,94857.0,N,IT,61.0
+415,Jack Williams,2020-10-11,87068.0,Y,Engineering,59.9
+416,  Liam Lopez  ,2024.06.06,54289.0,No,HR,86.2
+33,Noah Wilson,2015-09-03,105287.0,No,Legal,90.0
+418,  Sam Rodriguez  ,2024-05-26,124191.0,True,Engineering,52.7
+419,Bob Garcia,10/08/2019,5000000.0,No,Sales,82.2
+420,Henry Taylor,2022-11-20,50194.0,N,IT,90.8
+421,Bob Jones,10/15/2019,65860.0,No,finance,81.3
+422,Grace Lopez,02/04/2023,66527.0,N,  Marketing  ,52.6
+423,GRACE MARTINEZ,2020-07-10,134581.0,No,Marketing,66.9
+424,  Mila Lopez  ,2017-06-11,-4077.0,,Legal,98.7
+425,Mila Taylor,2024-01-26,63231.0,True,Finance,88.5
+426,Quinn Hernandez,2018-11-22,92229.0,N,  Engineering  ,112.63584396261327
+427,Rose Miller,2021.10.11,70354.0,No,Sales,70.3
+428,Jane Martinez,2019-02-27,66375.0,yes,Customer Support,79.8
+429,Olivia Taylor,10/05/2019,49426.0,False,Engineering,64.3
+430,frank smith,2016-01-13,134508.0,No,Legal,83.3
+431,Liam Hernandez,2020-05-29,107492.0,,Engineering,61.9
+432,eve anderson,2020-04-18,121767.0,,Legal,92.6
+433,Jack Hernandez,2017-05-18,66668.0,yes,Engineering,56.8
+434,John Lopez,2021-03-07,75649.0,No,legal,83.4
+435,Olivia Thomas,2021.10.06,94183.0,No,customer support,89.9
+436,Alice Martinez,2017-01-05,91440.0,N,Legal,70.0
+437,Jack Jones,2020-12-23,,yes,Legal,77.7
+438,Noah Martin,2024-05-07,89751.0,No,Customer Support,80.1
+439,Liam Jones,2019-10-29,139147.0,,Customer Support,
+440,EVE GARCIA,2016-04-13,107497.0,N,HR,66.8
+441,Paul Gonzalez,2021-07-12,118445.0,Y,IT,63.3
+442,Quinn Thomas,2015-10-30,113064.0,Yes,  Marketing  ,122.87353669448382
+443,Paul Rodriguez,2017-03-28,119186.0,No,  Engineering  ,61.5
+444,John Anderson,invalid_date,79309.0,N,  Engineering  ,80.4
+12,Olivia Taylor,2020-09-16,56332.0,True,  Finance  ,73.5
+446,quinn williams,2022-03-15,121551.0,yes,HR,90.0
+447,JANE WILLIAMS,2016-09-20,123048.0,Y,engineering,71.0
+448,Paul Jackson,2015-03-13,92148.0,True,  Finance  ,146.95772940722594
+449,Sam Davis,03/08/2019,76659.0,Yes,  IT  ,72.9
+450,rose thomas,2020-04-30,125386.0,N,Customer Support,62.8
+451,  Ivy Hernandez  ,2022-12-25,61196.0,yes,Legal,86.8
+452,EVE BROWN,2015-07-02,92098.0,Yes,Legal,96.8
+453,Sam Wilson,2016-11-30,50331.0,yes,engineering,67.8
+454,Charlie Taylor,2019.10.03,137149.0,No,Customer Support,60.1
+455,Jane Thomas,07/09/2021,146341.0,N,  Customer Support  ,51.3
+456,Frank Moore,2022-01-18,94089.0,No,IT,65.4
+457,Liam Jones,2020-12-17,102747.0,Yes,customer support,73.4
+458,  Grace Moore  ,2016-03-25,98967.0,,  Finance  ,81.2
+459,Quinn Moore,12/29/2019,109220.0,No,Sales,83.1
+460,quinn thomas,2018-11-08,88086.0,,HR,66.5
+461,Ivy Garcia,2022-11-03,132550.0,No,finance,51.5
+462,Charlie Martin,2017-11-14,127559.0,No,finance,97.2
+463,Liam Rodriguez,2018-03-15,107932.0,yes,Engineering,73.0
+464,John Miller,2019.09.16,148327.0,Yes,customer support,78.0
+465,Jack Moore,2021-02-08,65910.0,yes,Sales,87.8
+466,CHARLIE JOHNSON,2017-03-08,142854.0,True,marketing,52.7
+467,Mila Lopez,2024.04.07,147779.0,True,  Legal  ,67.8
+468,Jane Jackson,2016-02-24,109514.0,Yes,  Legal  ,74.2
+469,Liam Jackson,2023-04-29,49891.0,No,sales,57.6
+470,Quinn Martinez,08/07/2021,71718.0,Yes,HR,60.2
+471,Henry Martinez,2020-05-27,92743.0,N,Legal,28.966574714734506
+472,Bob Gonzalez,04/29/2018,5000000.0,Yes,Finance,92.0
+473,sam smith,2020.07.12,139179.0,No,legal,75.9
+474,Noah Rodriguez,2021-08-21,129331.0,,IT,75.2
+475,rose miller,,98612.0,No,Sales,84.5
+476,Olivia Jones,2019-12-26,81421.0,False,Marketing,115.64703471003415
+477,Quinn Wilson,2016-06-28,59156.0,No,Marketing,96.7
+478,John Anderson,01/26/2017,60726.0,True,Customer Support,77.7
+479,Eve Johnson,2019.10.21,63754.0,Yes,Legal,65.2
+480,Jane Rodriguez,,112122.0,N,Engineering,53.3
+481,Noah Davis,2019-05-24,67226.0,False,legal,80.6
+482,jack williams,2017-08-16,-3630.0,No,legal,80.5
+483,jack williams,2023-12-24,71046.0,,Engineering,82.0
+484,Eve Lopez,2016-04-28,73049.0,False,finance,89.1
+485,SAM MOORE,2022-03-01,108983.0,No,IT,70.6
+486,Sam Rodriguez,2016-09-25,51060.0,N,Legal,62.3
+487,  Mila Williams  ,09/27/2015,,Y,Finance,70.6
+488,Sam Taylor,2022-10-28,66329.0,Yes,engineering,56.7
+91,Bob Davis,2021-04-04,80526.0,No,Marketing,46.34377217666999
+490,Sam Hernandez,2017-09-26,80652.0,,HR,77.1
+491,Jack Johnson,2023-10-25,62094.0,True,sales,86.2
+492,Paul Taylor,04/19/2020,-3602.0,True,IT,54.4
+493,Noah Martin,2021-07-31,46819.0,Yes,Legal,
+494,Paul Gonzalez,09/16/2020,109347.0,True,Engineering,73.9
+495,Alice Johnson,2023.12.12,123070.0,True,Finance,93.2
+496,Olivia Hernandez,2020-01-29,123981.0,yes,Finance,97.7
+497,Ivy Garcia,2024-02-27,90006.0,,legal,71.0
+498,Eve Jones,2018-06-07,74758.0,,Legal,96.3
+499,OLIVIA THOMAS,2019.08.14,69297.0,No,it,
+500,  Paul Thomas  ,2016-08-07,77604.0,No,Customer Support,123.88287930709431
+501,BOB JONES,2017-04-09,108669.0,,Marketing,
+502,Ivy Brown,10/22/2024,125890.0,True,HR,57.0
+503,Henry Thomas,2020-03-15,101825.0,No,Finance,87.3
+504,henry moore,2023-12-17,80303.0,Y,Engineering,85.2
+505,Rose Gonzalez,,105623.0,Yes,  Legal  ,71.7
+506,Rose Moore,2015-02-02,99808.0,False,Sales,89.2
+507,SAM DAVIS,12/02/2024,56602.0,N,sales,62.6
+508,LIAM SMITH,2022-01-28,48811.0,N,Legal,66.8
+509,Grace Jackson,02/27/2023,-2445.0,N,Legal,78.9
+510,Rose Davis,2016.01.21,77250.0,No,IT,97.8
+511,Noah Johnson,2017-12-22,68072.0,True,Customer Support,73.3
+512,Mila Hernandez,,82021.0,False,IT,97.3
+513,Grace Taylor,2021-06-07,95053.0,Y,HR,84.2
+514,Olivia Martin,2017-02-22,135494.0,Y,Sales,55.0
+53,QUINN JONES,10/20/2022,46247.0,N,customer support,80.2
+516,Paul Garcia,2015-05-26,66100.0,No,Customer Support,93.7
+517,Kelly Miller,invalid_date,47357.0,No,  HR  ,96.9
+518,Noah Johnson,2021-05-27,55637.0,Yes,finance,98.4
+519,Ivy Thomas,2015-07-10,,,marketing,92.7
+520,Eve Brown,2021-05-03,149496.0,No,Finance,50.6
+521,Eve Martin,2023-11-21,90764.0,Y,legal,64.5
+522,Frank Johnson,2017-07-21,82400.0,,sales,
+523,Olivia Rodriguez,,113292.0,N,customer support,70.3
+70,Grace Taylor,2024-01-27,70065.0,yes,Sales,86.2
+56,  Mila Davis  ,2015-10-10,105841.0,No,IT,68.6
+526,frank williams,,93411.0,N,customer support,97.0
+527,BOB MARTIN,,124235.0,False,  Engineering  ,66.6
+528,Henry Martin,2018-12-25,62412.0,No,Engineering,52.9
+529,Charlie Jackson,2020-02-06,72532.0,Y,Customer Support,60.9
+530,Ivy Lopez,2020-06-02,134062.0,N,customer support,
+531,Jane Martin,01/14/2019,78147.0,yes,sales,62.8
+532,Kelly Davis,2020-08-10,88343.0,,Legal,63.6
+533,  Alice Lopez  ,2016-04-27,134149.0,yes,customer support,117.5943485857247
+534,Noah Thomas,2018-01-11,100243.0,Yes,Finance,69.3
+535,  Noah Smith  ,2023-03-19,112756.0,yes,sales,89.5
+536,Grace Jackson,2019-02-14,96499.0,False,IT,66.1
+537,Quinn Jones,2017-04-15,138199.0,True,hr,79.4
+538,kelly williams,2015-06-29,127325.0,Yes,Finance,82.9
+539,Sam Jackson,2018-01-05,116526.0,No,Legal,57.2
+540,Alice Wilson,,77308.0,,IT,77.0
+541,sam smith,2016-11-22,139765.0,No,hr,93.4
+542,Noah Gonzalez,2020.04.20,142095.0,No,Sales,98.3
+543,Charlie Taylor,2020-08-08,-845.0,yes,Customer Support,63.461252411705175
+544,Charlie Smith,2023-05-04,116266.0,False,IT,82.1
+545,John Gonzalez,2019-08-11,136696.0,Yes,Sales,70.01014737570168
+546,Mila Smith,2020-07-01,106209.0,No,IT,63.3
+547,Grace Smith,,109346.0,,customer support,76.7
+548,Liam Gonzalez,2019-04-17,126324.0,,HR,78.2
+549,olivia davis,2018-01-24,123204.0,yes,Customer Support,58.1
+550,  Kelly Jackson  ,2022-08-26,108571.0,False,Engineering,50.1
+551,  Frank Martin  ,2016-03-02,116767.0,yes,Finance,83.5
+552,Henry Johnson,11/30/2020,91932.0,True,Sales,64.2
+553,Charlie Smith,2015-01-19,64315.0,Yes,Engineering,82.3
+554,Bob Brown,08/14/2016,46736.0,Yes,  IT  ,77.9
+555,Paul Taylor,2024-07-16,84054.0,True,Sales,62.7
+556,  Liam Wilson  ,2023-03-10,55891.0,True,IT,89.8
+557,ALICE GONZALEZ,2016-01-23,145975.0,,marketing,75.0
+558,kelly jackson,2022-09-18,114633.0,yes,  Marketing  ,90.1
+559,John Lopez,2019-01-26,-2432.0,yes,Marketing,90.3
+560,grace johnson,2021.07.28,63262.0,No,Marketing,67.5
+561,Noah Gonzalez,2016-09-15,-520.0,True,Customer Support,54.0
+562,Paul Jones,2020-01-08,95605.0,Y,Customer Support,62.7
+563,charlie smith,2018.06.13,66774.0,No,IT,86.3
+564,Noah Anderson,2016-01-17,121962.0,N,legal,65.4
+565,Rose Jackson,2024-12-23,119602.0,False,marketing,90.9
+566,Noah Martinez,2015-05-23,118325.0,,Engineering,91.2
+567,Kelly Martinez,2017-07-10,78676.0,Y,Finance,56.2
+568,Liam Smith,2023.11.10,122187.0,Yes,legal,126.31700171506236
+569,Ivy Wilson,2020-10-26,142149.0,yes,finance,70.7
+570,Liam Martinez,2015-05-17,50177.0,No,IT,98.7
+571,Jack Davis,2020-03-06,61960.0,,Customer Support,69.7
+572,  Quinn Martinez  ,2021-08-12,61005.0,Y,hr,70.5
+573,Kelly Brown,2024-10-16,47611.0,Yes,IT,53.8
+574,John Davis,11/09/2015,105310.0,,Customer Support,79.4
+575,Sam Brown,2015.02.01,133313.0,N,engineering,56.5
+576,john martin,2017-12-14,62724.0,,it,52.4
+577,Noah Brown,2023-09-27,108810.0,Yes,HR,64.3
+93,ivy thomas,2015-09-10,95671.0,False,it,91.8
+579,Henry Williams,2019-05-01,102056.0,Y,legal,87.9
+580,CHARLIE LOPEZ,,82869.0,No,Finance,64.7
+581,Sam Thomas,2015-07-29,142029.0,Yes,IT,90.5
+582,Jack Thomas,,93684.0,No,Finance,58.8
+583,  Grace Jackson  ,2021-01-30,99799.0,yes,Engineering,50.8
+584,Bob Wilson,2023-07-22,73783.0,Yes,IT,50.3
+585,Frank Johnson,2024.07.01,115642.0,True,Legal,92.3
+586,Olivia Smith,2022-02-02,67978.0,yes,Sales,63.7
+587,Sam Anderson,2016-07-19,66093.0,,HR,66.5
+588,Henry Smith,2024-12-06,65705.0,Y,Sales,57.5
+589,Charlie Williams,,78242.0,yes,  Engineering  ,74.7
+590,  Frank Hernandez  ,2018-06-13,100208.0,yes,Marketing,84.1
+591,Kelly Anderson,2020-04-07,107042.0,False,Legal,52.35069447640844
+592,Grace Davis,2017-04-17,49434.0,Y,Customer Support,95.3
+593,JOHN GARCIA,2023-05-10,78745.0,N,sales,56.5
+594,  Noah Garcia  ,2019-08-08,5000000.0,N,Finance,50.7
+595,Olivia Taylor,2017-07-20,95301.0,True,marketing,54.9
+596,Paul Moore,2024-07-09,94015.0,Yes,Legal,58.1
+597,Paul Garcia,2018-02-03,46188.0,Yes,Customer Support,81.6
+598,Liam Lopez,2022.06.07,5000000.0,yes,Sales,98.6
+599,Charlie Jackson,2019-10-06,102655.0,N,IT,91.2
+600,Jane Moore,2017-07-13,97270.0,No,HR,71.2
+601,Liam Davis,04/01/2022,-4129.0,Yes,HR,91.5
+602,Jack Anderson,,145084.0,Y,  Finance  ,55.9
+603,henry jones,09/14/2022,60593.0,N,legal,92.0
+604,john jackson,01/04/2021,88097.0,Y,  IT  ,56.8
+605,Frank Smith,2021-05-23,85228.0,yes,hr,56.1
+606,EVE WILLIAMS,2020.04.17,145847.0,False,Marketing,76.4
+607,BOB LOPEZ,06/18/2018,96425.0,yes,Legal,59.9
+608,Henry Moore,2015-01-06,136292.0,No,HR,96.5
+609,Rose Moore,05/30/2023,135679.0,N,Legal,66.0
+610,Noah Smith,2021-06-26,114276.0,False,Sales,92.5
+611,Bob Miller,04/09/2015,59605.0,No,it,66.2
+612,john rodriguez,2022-05-10,50678.0,True,Engineering,88.6
+613,KELLY GARCIA,2020-09-13,88230.0,Y,Legal,54.7
+614,grace rodriguez,2022-01-14,132722.0,,legal,80.2
+615,Jane Wilson,2021-09-24,138962.0,,IT,76.3
+616,Jane Williams,2015-05-15,137451.0,Y,Engineering,79.5
+617,Mila Williams,2020.07.24,120955.0,False,engineering,57.6
+618,Mila Martinez,10/18/2016,104612.0,N,IT,67.8
+619,Kelly Gonzalez,2022-06-28,5000000.0,,Sales,97.9
+620,Jane Martin,2022.07.04,71488.0,Yes,legal,90.6
+621,  Olivia Garcia  ,2022-07-05,68872.0,True,HR,52.9
+622,Jane Williams,2019-11-20,137474.0,False,Finance,84.8
+623,Frank Miller,2021-08-08,60405.0,True,Sales,77.1
+624,IVY MARTINEZ,2016-05-21,48198.0,Y,IT,54.2
+625,GRACE GONZALEZ,2015-09-30,129172.0,,Customer Support,86.8
+626,bob hernandez,2021-11-24,71972.0,False,IT,80.5
+627,paul moore,2020-09-05,86329.0,N,Marketing,50.9
+628,Grace Hernandez,06/25/2021,63363.0,No,Engineering,93.1
+629,Liam Davis,2018-10-05,111561.0,Yes,IT,97.1
+630,paul miller,2020-10-24,79633.0,,it,69.3
+631,  Bob Miller  ,2016-04-29,92346.0,False,HR,53.5
+632,Grace Jones,2022-02-13,97234.0,,Finance,88.1
+633,Sam Martin,07/30/2019,126927.0,Yes,hr,64.8
+634,Grace Anderson,,140660.0,False,HR,9.753897637383691
+635,Bob Davis,09/16/2017,73106.0,False,Engineering,85.0
+636,Eve Jackson,2018-08-02,77969.0,yes,Engineering,83.6
+637,MILA ANDERSON,2022.08.06,106444.0,True,Customer Support,70.0
+638,Eve Wilson,2015.02.07,122895.0,No,Sales,79.3
+639,  Mila Davis  ,2023-05-24,50935.0,,finance,88.9
+640,  Bob Lopez  ,2021-12-08,49402.0,No,hr,
+641,Rose Anderson,2024-11-25,5000000.0,Yes,Marketing,62.5
+642,Jack Jones,2016-09-11,61110.0,Yes,hr,63.2
+643,Jack Johnson,2022-11-19,111438.0,yes,  Legal  ,64.5
+30,Sam Gonzalez,2023.11.30,104437.0,No,HR,98.3
+645,Paul Moore,2019-09-28,121500.0,True,Legal,50.7
+646,Bob Martin,2019-03-17,84609.0,,Legal,87.8
+647,Jane Williams,2019.05.14,98803.0,N,Legal,55.3
+648,Kelly Brown,2015.05.30,123785.0,False,Finance,85.6
+649,Noah Taylor,2017-10-29,117868.0,Y,Customer Support,75.0
+650,Charlie Garcia,2017-09-26,76415.0,yes,Engineering,95.3
+651,Ivy Martinez,2022-04-14,136690.0,False,legal,57.6
+652,sam jackson,03/14/2023,87291.0,False,marketing,96.2
+653,Kelly Rodriguez,2021-08-08,125801.0,False,Customer Support,70.9
+654,Eve Gonzalez,2016.05.13,82542.0,No,Marketing,
+655,Liam Rodriguez,,51098.0,Yes,it,87.2
+656,JACK JACKSON,2019-12-01,62955.0,False,Engineering,90.4
+657,Eve Miller,,5000000.0,,Customer Support,54.9
+658,HENRY LOPEZ,10/02/2021,68998.0,yes,  Marketing  ,94.9
+55,Frank Garcia,2017-05-08,52463.0,yes,Customer Support,91.7
+660,John Thomas,06/20/2019,118312.0,Y,Sales,56.1
+661,Charlie Wilson,2023-12-22,65339.0,yes,Legal,89.4
+662,  Noah Garcia  ,2016-05-07,130141.0,Y,Customer Support,107.23780380419964
+663,liam moore,08/13/2016,144197.0,,Sales,64.7
+664,Frank Brown,2023-06-16,67076.0,Yes,engineering,77.6
+665,EVE THOMAS,2015.09.27,62608.0,,  HR  ,58.5
+666,Charlie Williams,08/23/2017,118609.0,True,Sales,71.6
+667,IVY DAVIS,2022.09.14,135348.0,yes,it,51.2
+668,Bob Johnson,2015-01-24,149543.0,No,customer support,94.5
+669,Grace Martinez,2015-09-23,136126.0,yes,Customer Support,95.3
+670,Liam Gonzalez,2022-09-23,88176.0,No,HR,84.2
+671,  Olivia Rodriguez  ,2020-06-13,106972.0,No,Finance,67.6
+672,Eve Jackson,2015-04-30,93177.0,No,Legal,51.7
+673,olivia williams,01/20/2021,66514.0,Y,it,62.2
+674,alice hernandez,2024-11-13,141930.0,No,HR,58.7
+675,Eve Taylor,2018.06.13,5000000.0,Yes,Finance,74.6
+676,Olivia Martinez,2017-05-24,147275.0,False,it,65.1
+677,Sam Taylor,2020-08-08,69587.0,True,sales,58.7
+678,John Moore,2022-01-16,122716.0,True,IT,85.4
+679,Rose Gonzalez,,94470.0,N,Finance,84.2
+680,Charlie Lopez,2022-03-09,53863.0,No,legal,50.4
+681,olivia garcia,2022-10-30,141583.0,Yes,hr,61.4
+682,grace thomas,2023-02-20,106175.0,No,Marketing,63.5
+50,Grace Anderson,2016-10-18,125390.0,,Legal,52.3
+684,HENRY TAYLOR,2022-06-24,141439.0,Y,HR,53.0
+685,Ivy Smith,2017.05.10,66574.0,Y,Legal,61.0
+686,charlie martin,2015-07-02,114163.0,True,Sales,85.8
+687,Ivy Taylor,2024-11-15,73992.0,yes,sales,2.891728890392109
+688,Charlie Taylor,2016.01.22,65805.0,yes,HR,55.6
+689,Jane Brown,2018-05-17,147449.0,N,finance,85.9
+690,Jack Jones,invalid_date,141840.0,No,HR,60.1
+691,NOAH JACKSON,2020-12-08,58593.0,,  HR  ,96.3
+692,John Miller,2022.09.20,67962.0,N,HR,
+693,LIAM MARTIN,03/15/2019,96964.0,N,Legal,
+694,ROSE ANDERSON,2017.05.13,57168.0,False,Customer Support,63.7
+695,Liam Brown,2024-02-07,72181.0,N,engineering,97.4
+696,Mila Anderson,01/20/2018,5000000.0,Y,Sales,65.9
+697,Alice Taylor,2019-01-24,77068.0,N,IT,67.6
+698,  Charlie Moore  ,2017-12-23,139069.0,True,Engineering,63.1
+699,Mila Jones,2017-04-07,94052.0,No,Customer Support,58.4
+700,Jack Lopez,2018-04-09,106738.0,No,Legal,94.5
+701,Quinn Johnson,2022-12-09,136075.0,N,HR,95.2
+702,  Alice Johnson  ,2023-07-04,62148.0,True,marketing,88.8
+703,Quinn Taylor,2019-12-14,59502.0,Y,HR,2.430647566280908
+704,Paul Lopez,2020-07-14,68391.0,Yes,legal,58.8
+705,Jane Brown,2019.12.30,63919.0,Y,marketing,28.104578138109414
+706,IVY MARTIN,2018-12-30,144576.0,yes,  HR  ,77.3
+707,Jane Johnson,02/23/2016,83765.0,False,IT,75.8
+708,Jack Rodriguez,2015-09-13,100918.0,False,IT,71.1
+709,Jack Anderson,invalid_date,99248.0,False,engineering,96.0
+710,Paul Lopez,2024.06.01,83523.0,yes,HR,54.7
+711,  Kelly Jackson  ,invalid_date,56848.0,False,marketing,56.3
+712,Jane Lopez,03/17/2021,126353.0,Yes,IT,68.1
+713,EVE SMITH,2021-08-08,85002.0,True,Finance,92.9
+714,Alice Jones,2021-12-21,92616.0,,it,64.3
+715,LIAM MARTIN,2015-11-06,129635.0,N,Sales,93.3
+716,Ivy Lopez,2015-01-20,78286.0,No,Marketing,23.39967986988579
+717,Rose Smith,2019-07-08,69360.0,No,finance,115.79876629174292
+718,Frank Miller,2019-04-24,132386.0,No,  Legal  ,79.2
+719,Ivy Wilson,2019-05-29,124225.0,False,HR,68.2
+720,Bob Hernandez,2023.08.01,56869.0,True,Customer Support,61.1
+721,Olivia Taylor,2024.08.23,85261.0,N,Engineering,50.3
+722,Paul Garcia,2017.06.01,-4694.0,True,HR,55.4
+723,Sam Brown,2019-04-03,42669.0,,customer support,93.3
+724,Ivy Lopez,12/26/2016,74152.0,N,  Legal  ,82.2
+725,Liam Thomas,invalid_date,72680.0,True,IT,76.3
+726,Henry Jones,2019.10.31,5000000.0,N,  Engineering  ,86.5
+727,  John Brown  ,2023-02-14,148093.0,True,Marketing,
+728,  Henry Hernandez  ,2019.08.20,139090.0,N,IT,82.8
+729,Charlie Hernandez,2021-05-07,76532.0,Y,IT,
+730,Ivy Davis,2015-08-09,130076.0,No,HR,69.1
+731,John Gonzalez,2021-05-03,62932.0,Y,Finance,56.4
+732,Jane Anderson,2021-07-28,132495.0,N,Marketing,75.7
+733,Olivia Martin,2018-02-08,85795.0,False,Marketing,
+734,Quinn Wilson,09/03/2023,85959.0,N,HR,91.3
+735,Mila Williams,2016-06-09,92643.0,Yes,Legal,97.7
+736,Mila Taylor,2024-05-02,127664.0,False,  Legal  ,63.2
+737,PAUL MILLER,invalid_date,-2922.0,yes,IT,20.693328995562688
+738,ivy taylor,2017-11-24,66992.0,Yes,Legal,92.3
+739,Liam Williams,2023-08-12,90549.0,No,Marketing,88.9
+740,  Jack Gonzalez  ,2022-07-30,55189.0,Yes,Engineering,84.7
+741,Olivia Johnson,2017.12.16,141053.0,No,customer support,71.6
+742,Eve Brown,2015.10.02,52077.0,Yes,Marketing,66.4
+743,Paul Williams,2016-11-04,98791.0,Y,engineering,90.7
+744,ROSE MARTINEZ,,68680.0,No,it,83.8
+745,Mila Gonzalez,2017.07.11,5000000.0,yes,Finance,97.5
+746,JOHN TAYLOR,2017-05-05,5000000.0,Y,IT,61.2
+747,Mila Brown,04/17/2020,99490.0,No,  Customer Support  ,80.5
+748,Paul Miller,2023-05-27,99645.0,True,Marketing,57.8
+749,  Noah Moore  ,2016-07-30,92462.0,No,Legal,59.2
+750,Noah Thomas,2015-08-09,58160.0,N,Legal,95.1
+751,Mila Martinez,2022-04-10,128234.0,Y,Legal,59.6
+752,John Davis,07/25/2019,124754.0,True,sales,76.6
+753,Jack Moore,,100239.0,yes,HR,67.6
+754,Olivia Anderson,2020-01-08,123712.0,No,IT,79.6
+755,bob jones,08/27/2022,57817.0,False,marketing,60.0
+756,Charlie Johnson,11/10/2015,148912.0,yes,Sales,74.8
+757,Kelly Smith,2022-03-03,58964.0,False,IT,60.0
+758,John Jones,2016-07-16,113990.0,yes,Sales,67.0
+759,Ivy Jones,2015-07-09,,Yes,  Legal  ,73.8
+760,  Grace Jackson  ,invalid_date,-1363.0,No,Sales,62.0
+761,Ivy Williams,2021-03-05,117331.0,Y,Sales,80.45613082573855
+762,Bob Smith,2022.05.25,105790.0,Y,Marketing,68.28082460370794
+763,Quinn Lopez,2020-04-01,-1666.0,Yes,it,83.6
+764,Quinn Martin,2020-01-26,83085.0,yes,IT,67.8
+765,Eve Smith,2023-12-05,74812.0,True,Legal,94.1
+766,Jack Gonzalez,12/20/2015,5000000.0,False,Engineering,98.6
+767,Kelly Hernandez,01/19/2016,141181.0,,Legal,72.5
+768,SAM MARTINEZ,05/24/2018,117309.0,N,Sales,74.7
+769,  Frank Davis  ,2021.01.20,138403.0,Y,Marketing,72.6
+770,Frank Lopez,2018-06-04,130669.0,Y,HR,
+771,Paul Wilson,,95676.0,True,Marketing,96.5
+772,Charlie Miller,2017-05-16,64230.0,No,HR,69.0
+773,  Henry Rodriguez  ,2024-09-14,89008.0,False,Engineering,78.3
+774,Kelly Johnson,2023-03-04,47523.0,False,sales,73.0
+775,Quinn Hernandez,2022-09-23,75212.0,No,Finance,56.6
+776,  Henry Martin  ,2019-02-27,139213.0,Y,HR,93.3
+777,Ivy Williams,08/24/2019,135558.0,Yes,HR,93.1
+778,Mila Brown,01/19/2021,113913.0,Yes,IT,86.2
+779,Ivy Hernandez,2023-02-01,71663.0,Yes,Finance,86.8
+780,  Olivia Williams  ,2024-02-16,104751.0,Yes,Engineering,95.3
+781,Sam Garcia,2018-09-11,59345.0,False,Customer Support,97.5
+782,Bob Lopez,2021-12-25,85658.0,Yes,HR,52.7
+783,QUINN TAYLOR,2018.09.24,91307.0,True,Finance,65.4
+784,noah moore,2023.09.26,87732.0,No,customer support,69.2
+785,  Olivia Moore  ,2015-08-12,69550.0,N,Marketing,59.2
+786,Eve Taylor,2016-04-25,129390.0,No,IT,75.2
+787,john smith,2019.05.27,93830.0,No,Customer Support,85.2
+788,  Olivia Jackson  ,2017-10-24,115239.0,,engineering,93.0
+789,Paul Smith,,,yes,  Finance  ,78.7
+790,Jack Johnson,2022-07-05,5000000.0,yes,Finance,78.7
+791,Ivy Martinez,2017.07.06,142191.0,N,Customer Support,66.9
+792,Jack Wilson,2019-09-05,67956.0,yes,Sales,86.3
+793,EVE GARCIA,2017-08-22,50144.0,False,Legal,83.6
+794,ivy wilson,2019-03-14,100824.0,True,customer support,61.574796140340084
+795,Bob Jackson,06/21/2023,56153.0,yes,Marketing,87.9
+796,Olivia Davis,2019-09-09,74853.0,Yes,Engineering,63.0
+797,  Jane Gonzalez  ,07/31/2015,92942.0,Y,  Legal  ,94.2
+798,  Mila Thomas  ,2023-11-11,117437.0,,hr,80.2
+799,  Noah Lopez  ,11/05/2021,92206.0,Y,Customer Support,93.4
+800,PAUL GONZALEZ,2024-02-23,104555.0,No,Sales,62.4
+801,  Jane Martinez  ,invalid_date,61762.0,N,Engineering,67.6
+802,  Ivy Jones  ,2016-05-28,116967.0,,Sales,72.4
+803,  Paul Hernandez  ,06/15/2017,123243.0,True,Customer Support,77.9
+69,Jack Hernandez,2020-02-06,102597.0,True,  HR  ,73.2
+805,Liam Martinez,2020-05-02,123798.0,False,Sales,88.4
+806,Charlie Jackson,2019-07-24,115099.0,,HR,71.5
+807,Frank Thomas,2017-07-03,112580.0,Y,  Legal  ,80.4
+808,Mila Garcia,2016-10-18,52957.0,True,engineering,55.6
+809,Henry Thomas,2022.07.01,76182.0,yes,sales,98.3
+810,Quinn Jones,2021-10-26,130351.0,yes,Marketing,94.6
+811,HENRY GONZALEZ,2020-11-18,5000000.0,True,Sales,83.5
+812,Bob Miller,2016-04-29,142188.0,No,IT,60.5
+813,  Bob Gonzalez  ,2016-08-28,74017.0,,Finance,74.6
+814,Eve Gonzalez,2023.12.29,63467.0,No,  Sales  ,92.9
+815,noah martin,10/14/2019,131005.0,No,sales,96.6
+816,Jane Jones,2022-01-21,56935.0,True,Sales,79.9
+817,Bob Brown,2020.07.09,140829.0,Yes,finance,75.1
+818,Ivy Miller,2017-12-20,137062.0,True,HR,61.5
+819,ROSE JONES,2018-02-18,71935.0,Y,legal,93.6
+820,Alice Rodriguez,11/27/2018,116796.0,True,Sales,56.3
+821,Eve Taylor,2015.08.07,52838.0,No,Legal,89.1
+822,Henry Hernandez,04/09/2023,83363.0,Yes,Engineering,59.2
+823,Alice Martin,2015-04-20,138942.0,yes,engineering,73.2
+824,Charlie Gonzalez,2015-09-03,74721.0,Yes,Marketing,77.3
+825,BOB THOMAS,2019-10-15,54335.0,Y,IT,78.6
+826,charlie martin,2015-11-21,106766.0,Yes,HR,66.6
+827,Charlie Miller,2024-10-19,127249.0,False,marketing,75.5
+828,Jack Hernandez,2021.12.31,56367.0,No,Sales,67.8
+829,Rose Jackson,,113548.0,Y,Marketing,84.3
+830,eve wilson,2024-08-05,46988.0,No,Finance,95.0
+831,quinn taylor,2021.01.27,77355.0,True,HR,86.6
+832,Quinn Davis,2019.06.11,61269.0,False,customer support,90.0
+833,Henry Taylor,03/05/2015,127704.0,,Customer Support,40.44838750198526
+834,BOB MOORE,2022-06-02,136463.0,Yes,Marketing,68.7
+835,Paul Martinez,2019-01-02,102859.0,False,legal,70.3
+836,Bob Miller,02/23/2016,45473.0,Yes,Legal,95.2
+837,  Paul Gonzalez  ,2016-12-23,57488.0,False,  HR  ,64.8
+838,NOAH THOMAS,2018-02-10,86861.0,No,Legal,81.5
+839,Henry Davis,2020-06-13,94002.0,No,Finance,64.9
+840,  Ivy Rodriguez  ,2018-03-16,-3237.0,Y,Sales,85.8
+841,Frank Smith,2019-03-24,-4560.0,,  Sales  ,63.8
+842,Charlie Martinez,06/15/2018,142513.0,Yes,HR,53.2
+843,  Rose Lopez  ,07/03/2015,125442.0,N,Legal,126.63682854004352
+76,bob martinez,2019.02.08,114715.0,yes,Customer Support,53.0
+845,Noah Wilson,05/02/2018,5000000.0,No,hr,75.2
+846,Noah Martin,2015-06-04,107592.0,Y,marketing,84.2
+847,Alice Wilson,2021-01-04,138158.0,True,  Sales  ,84.2
+848,Jane Garcia,2017-04-12,144001.0,N,Marketing,90.3
+849,Ivy Martin,2018-01-02,136216.0,Y,legal,63.3
+850,Jane Wilson,2016-04-24,69206.0,Y,IT,67.8
+851,Kelly Hernandez,2019-06-05,95457.0,No,  Finance  ,98.7
+852,Mila Hernandez,2022-09-03,132675.0,No,HR,69.4
+853,John Davis,invalid_date,109156.0,,HR,92.5
+854,Henry Brown,2023-11-04,148719.0,No,Sales,52.0
+855,noah williams,2016-09-20,74182.0,True,Marketing,92.6
+856,Grace Jones,2015-07-17,77712.0,False,hr,94.8
+857,Rose Thomas,2017-05-10,122433.0,,Legal,53.8
+858,eve smith,02/01/2021,83386.0,No,Sales,68.3
+859,  Quinn Wilson  ,2019.05.10,101913.0,Y,Finance,54.3
+860,  Charlie Davis  ,2018-02-10,146390.0,Y,Sales,87.1
+861,  Jack Moore  ,2019.03.31,,Yes,Customer Support,82.0
+862,Charlie Rodriguez,2023.03.06,50822.0,Yes,Engineering,82.0
+49,Rose Lopez,2015.03.15,91899.0,yes,Legal,
+864,  Noah Martinez  ,2020-02-22,123570.0,yes,HR,58.7
+865,Kelly Rodriguez,2020.02.17,58056.0,True,HR,78.0
+866,Alice Williams,2021-10-08,124503.0,No,Customer Support,53.8
+867,frank gonzalez,2019-11-02,119130.0,yes,Finance,54.5
+868,  Quinn Williams  ,2020-11-09,115696.0,,IT,94.8
+869,ALICE MARTIN,,49718.0,,sales,64.1
+870,Liam Johnson,08/24/2015,,False,  HR  ,46.798099150773474
+871,  Quinn Taylor  ,2015-06-15,130861.0,Y,IT,
+872,Quinn Anderson,2019.06.27,94622.0,Yes,Sales,51.0
+873,Paul Gonzalez,2024-11-11,58587.0,yes,Engineering,63.0
+874,Ivy Martin,01/11/2017,92277.0,,Marketing,98.9
+875,Alice Rodriguez,2023.04.02,148946.0,,Legal,57.9
+876,alice lopez,invalid_date,77117.0,True,finance,98.0
+877,  Noah Jones  ,01/10/2024,130453.0,False,engineering,87.3
+878,Sam Wilson,invalid_date,132754.0,,Finance,93.2
+879,Jane Brown,2015-10-29,108394.0,True,  Sales  ,57.2
+880,Ivy Jones,2020.07.07,5000000.0,Yes,Sales,68.7
+881,Kelly Jones,02/07/2023,145321.0,,engineering,51.0
+882,Quinn Smith,2015-05-26,104807.0,No,HR,30.819298807081232
+883,Quinn Rodriguez,12/02/2019,119674.0,No,customer support,67.9
+884,Ivy Jones,2015-06-29,79433.0,Y,Customer Support,79.1
+885,  Alice Gonzalez  ,2019-02-05,-4809.0,No,Sales,90.8
+886,Sam Williams,,57287.0,False,HR,78.0
+887,Sam Thomas,2019-08-04,122443.0,No,Customer Support,98.8
+888,  Frank Jones  ,2015-12-23,45405.0,,Engineering,69.2
+889,Henry Johnson,2017-06-18,81551.0,No,legal,65.1
+890,Olivia Wilson,2024-07-26,77495.0,Y,Legal,72.3
+891,Jack Taylor,2022-02-04,145319.0,,IT,69.8
+892,Ivy Gonzalez,12/21/2024,148405.0,yes,hr,53.9
+893,Olivia Miller,2024-08-16,80121.0,False,  Finance  ,138.58859848591953
+894,  Rose Martin  ,2020-09-29,66427.0,yes,Legal,60.8
+895,Paul Martin,2018-04-25,83950.0,Yes,IT,56.8
+896,Eve Taylor,2023-12-09,114555.0,Y,HR,72.5
+897,Liam Garcia,2024-03-07,74509.0,,it,69.1
+898,Quinn Davis,01/08/2022,130743.0,yes,Legal,
+899,EVE DAVIS,2023-07-22,85898.0,No,Sales,88.8
+900,Rose Taylor,2019-11-05,119211.0,False,HR,45.44231058133648
+901,Quinn Hernandez,2017-09-13,130940.0,Yes,Customer Support,66.3
+902,HENRY JACKSON,2015-01-25,5000000.0,N,Customer Support,56.1
+903,John Rodriguez,2024-10-08,49806.0,Yes,IT,80.4
+904,Charlie Wilson,2021-10-07,48579.0,Y,Finance,85.2
+905,Ivy Martin,2020-03-14,77146.0,True,IT,97.2
+906,noah garcia,12/25/2021,142826.0,No,Marketing,95.0
+907,Eve Johnson,2018.09.22,51093.0,Y,Engineering,88.0
+908,  Olivia Wilson  ,2017-03-24,87266.0,N,Legal,66.495914962864
+909,QUINN JONES,2024-05-09,97519.0,N,HR,50.3
+910,Frank Moore,2021-06-13,64080.0,No,IT,71.9
+911,EVE DAVIS,2017-12-27,145186.0,,Finance,86.5
+912,EVE GARCIA,2022-08-18,134780.0,False,HR,56.6
+913,Alice Smith,2022-05-26,104117.0,yes,Marketing,91.6
+914,  Sam Jones  ,2023-07-21,45586.0,True,IT,76.2
+915,Bob Taylor,01/22/2019,65560.0,No,Sales,94.4
+916,Frank Jackson,2020-03-29,51999.0,False,marketing,93.8
+917,olivia anderson,2018.09.09,117723.0,No,customer support,63.7
+918,rose rodriguez,2019-05-23,-4890.0,yes,hr,88.0
+919,Olivia Wilson,03/18/2020,133176.0,,Sales,67.5
+920,Kelly Rodriguez,2017-03-11,110873.0,yes,Marketing,51.4
+921,  Quinn Brown  ,2022-10-22,127802.0,No,  Engineering  ,72.7
+922,John Martin,10/31/2020,115283.0,True,HR,96.6
+923,charlie miller,,45701.0,N,IT,93.1
+924,John Moore,2023-01-24,96456.0,yes,Sales,59.6
+56,Henry Anderson,2016-12-12,54134.0,True,Marketing,81.6
+926,Grace Garcia,2018-01-01,90568.0,yes,customer support,90.8
+927,mila hernandez,10/28/2023,-1136.0,Yes,  Marketing  ,65.1
+928,Ivy Thomas,2021-04-24,69055.0,True,HR,67.4
+929,Sam Rodriguez,10/03/2020,56020.0,No,Legal,
+930,frank jones,,5000000.0,False,Customer Support,66.2
+931,Mila Martin,2016-03-31,132463.0,False,Sales,57.0
+932,Kelly Johnson,invalid_date,106863.0,,Sales,90.4
+933,  Ivy Moore  ,2016.10.17,141090.0,No,Finance,72.2
+934,Jane Brown,2023-05-03,53561.0,Y,  HR  ,75.7
+935,Jane Thomas,2021.12.10,71103.0,True,Engineering,59.8
+936,liam jones,2022-11-09,70597.0,,Marketing,78.6
+937,Rose Davis,09/22/2015,58037.0,Y,engineering,62.9
+938,Kelly Rodriguez,,105564.0,False,marketing,66.0
+939,Olivia Williams,2018-09-25,45088.0,No,IT,96.3
+940,Eve Williams,2018-05-04,119485.0,N,Sales,64.8
+941,PAUL GARCIA,2018-12-07,67425.0,,Sales,6.408250779619873
+942,henry gonzalez,2024.04.24,98636.0,yes,customer support,38.06525493399439
+943,Liam Jones,2015-01-20,103379.0,Yes,Marketing,88.7
+944,Eve Brown,2018-06-09,147745.0,N,Finance,80.9
+945,Alice Wilson,2015-06-08,138350.0,N,IT,76.0
+946,OLIVIA SMITH,2019-04-04,77364.0,Y,Customer Support,93.1
+947,John Thomas,2016-11-07,79110.0,yes,Legal,84.6
+948,Liam Johnson,2017-11-04,5000000.0,,Customer Support,82.1
+949,jack jackson,2021.06.05,47471.0,N,Sales,96.1
+950,Paul Martinez,2020-11-06,137696.0,True,  Sales  ,93.8
+951,Liam Taylor,10/01/2018,129830.0,yes,hr,85.4
+952,Liam Miller,06/28/2017,51314.0,yes,engineering,84.6
+953,eve moore,2020-02-04,66630.0,True,HR,74.1
+954,Paul Taylor,2019-03-21,101408.0,True,Customer Support,92.1
+955,Grace Rodriguez,,60956.0,False,IT,85.3
+956,Rose Moore,2018-11-25,52512.0,No,Sales,93.5
+957,Rose Jackson,2016.09.15,146238.0,yes,Marketing,55.5
+958,Eve Thomas,,125765.0,,IT,85.5
+959,charlie moore,2019-01-06,147342.0,Yes,  Customer Support  ,97.3
+960,  Kelly Wilson  ,2017-03-22,148197.0,No,HR,67.6
+961,john williams,2018.07.09,120244.0,yes,finance,64.0
+962,Sam Garcia,2022-01-20,101117.0,False,IT,61.7
+963,John Anderson,2015-02-19,146199.0,No,Legal,74.5
+964,Rose Anderson,2024-01-16,103843.0,No,IT,70.9
+965,Paul Smith,2022-09-26,56861.0,yes,Marketing,70.7
+966,Ivy Jackson,2019.12.23,100991.0,No,sales,61.3
+967,FRANK WILSON,2024.08.04,82440.0,No,Customer Support,85.9
+968,Paul Jackson,09/21/2017,126012.0,No,Sales,96.8
+969,Grace Lopez,2015-07-09,86479.0,True,Marketing,72.2
+970,  Sam Williams  ,2023-04-29,99524.0,N,Finance,90.4
+971,Alice Jones,2023-03-12,144503.0,yes,  Engineering  ,80.5
+972,  Rose Williams  ,invalid_date,66976.0,No,legal,80.2
+973,ALICE JACKSON,invalid_date,101598.0,yes,Customer Support,52.6
+974,Alice Martin,2017-11-30,89503.0,Yes,Finance,74.6
+975,Kelly Brown,2023-08-02,113023.0,True,Legal,98.4
+976,Quinn Gonzalez,2022-11-26,117232.0,No,  Marketing  ,83.1
+977,  Grace Lopez  ,2023-01-11,54382.0,True,Customer Support,97.1
+978,Ivy Moore,2018-08-03,76708.0,,  Engineering  ,78.8
+979,Henry Taylor,2015-04-23,57140.0,Y,Finance,70.7
+980,Ivy Anderson,2020-01-15,93372.0,,finance,59.6
+981,Mila Jones,2015-08-12,87836.0,False,  Sales  ,58.0
+982,Jane Jackson,2019-12-11,58332.0,,IT,58.2
+983,Alice Jones,2017-04-25,113589.0,N,IT,61.3
+984,Noah Taylor,2020-01-05,80371.0,N,Legal,98.8
+985,Eve Thomas,2019-10-24,96563.0,False,Sales,75.4
+986,Sam Wilson,2019.09.07,122273.0,yes,Sales,88.8
+987,jack garcia,2020-08-04,55923.0,yes,IT,71.5
+988,Jack Smith,2024.04.21,103541.0,False,Engineering,81.7
+989,Olivia Moore,invalid_date,125366.0,No,  Finance  ,143.36493402204513
+990,alice jones,2023-10-30,81991.0,N,Customer Support,95.1
+991,  Olivia Davis  ,,91876.0,,finance,64.2
+992,Quinn Rodriguez,2024.02.20,91291.0,N,  Customer Support  ,82.7
+993,Liam Johnson,2022-01-16,130011.0,True,sales,59.0
+994,Jack Jones,,93731.0,False,Engineering,88.6
+65,ALICE THOMAS,2024-12-06,91506.0,No,  Engineering  ,53.2
+996,Jack Rodriguez,2022-03-14,121269.0,,customer support,95.1
+997,Jack Williams,2019.08.27,61845.0,Y,IT,59.4
+998,Paul Smith,2017-06-19,143090.0,,Finance,63.9
+999,jane gonzalez,2016-12-21,47850.0,N,IT,83.9
+1000,sam lopez,2022-01-16,111533.0,N,HR,72.0
+1001,charlie davis,invalid_date,94302.0,Y,Sales,76.8
+1002,Bob Martinez,11/12/2015,90991.0,,Customer Support,79.83769289578603
+29,Paul Hernandez,2021-05-17,71371.0,No,Customer Support,61.9
+1004,John Hernandez,2017-11-11,5000000.0,Yes,it,55.3
+1005,Mila Gonzalez,08/12/2016,133232.0,Yes,customer support,90.9
+1006,PAUL RODRIGUEZ,08/30/2019,133533.0,No,Customer Support,66.9
+1007,John Taylor,2024-02-22,123706.0,N,hr,
+1008,Sam Wilson,2018-05-10,65116.0,True,Sales,55.2
+1009,Kelly Thomas,2020-08-12,-3939.0,True,Engineering,90.5
+1010,Jane Lopez,2019.04.30,145800.0,Y,Engineering,75.6
+1011,Jack Jackson,2021-12-24,125851.0,No,Customer Support,62.7
+1012,Eve Martinez,,119307.0,N,Finance,63.9
+1013,Noah Moore,2023-10-19,-3660.0,True,Legal,97.0
+1014,  Ivy Brown  ,2015-08-24,58540.0,Y,legal,66.6
+1015,Bob Miller,,149201.0,Yes,Sales,70.8
+1016,GRACE GARCIA,2020-02-02,53401.0,No,Engineering,135.28044163609607
+1017,Eve Rodriguez,10/07/2017,138137.0,True,Customer Support,93.3
+1018,Frank Johnson,2017-08-10,,No,  Sales  ,57.4
+1019,MILA TAYLOR,01/10/2022,80424.0,,IT,67.6
+1020,  Henry Martin  ,2024-06-25,117811.0,False,Finance,148.89959577072534
+1021,  Bob Johnson  ,2019-08-17,140634.0,,Marketing,87.9
+42,FRANK WILSON,09/10/2020,113226.0,yes,engineering,88.6
+1023,  Jack Martinez  ,12/17/2023,98544.0,,Sales,83.7
+1024,Jane Williams,2017-10-26,64040.0,,Finance,81.7
+1025,KELLY TAYLOR,2020-11-20,116328.0,yes,Finance,60.1
+1026,Quinn Brown,2016-08-03,136550.0,True,Engineering,89.8
+1027,Rose Gonzalez,2021-01-17,138455.0,Y,Legal,79.1
+1028,BOB JOHNSON,2018-07-05,107283.0,Y,Finance,95.06633078408476
+1029,CHARLIE MOORE,04/12/2016,62399.0,No,HR,
+1030,Eve Smith,2019-08-17,142322.0,No,Engineering,73.2
+1031,Kelly Smith,11/12/2017,105363.0,,Customer Support,80.7
+1032,jane johnson,2016-04-09,109879.0,No,Marketing,87.6
+1033,Alice Moore,2015-10-27,45218.0,Y,hr,99.6006077306312
+1034,Quinn Davis,2024-03-17,95674.0,Yes,Engineering,52.6
+1035,Eve Rodriguez,2016-09-23,92286.0,N,Legal,101.0492711642625
+1036,Bob Williams,2016-02-03,141036.0,True,engineering,84.8
+1037,Alice Jones,2024-02-06,86768.0,,Customer Support,81.3
+1038,Alice Taylor,2018-01-09,52636.0,No,HR,87.6
+1039,Alice Rodriguez,10/13/2019,132340.0,yes,Finance,94.2
+1040,John Smith,2017-07-27,94865.0,True,  Sales  ,61.1
+1041,Ivy Moore,2023-04-21,146995.0,yes,Sales,4.305295556119293
+1042,Kelly Martinez,2019-04-30,139892.0,yes,finance,54.4
+1043,Jane Jackson,2019.03.03,84160.0,No,it,99.78697826964718
+1044,Charlie Rodriguez,2021.06.07,138868.0,,Sales,67.3
+1045,Sam Martin,2021-06-09,51369.0,Y,Marketing,68.4
+1046,Kelly Gonzalez,2017-05-02,141625.0,Yes,Sales,55.1
+1047,BOB ANDERSON,2015.11.19,81097.0,Y,Engineering,57.7
+1048,Jane Wilson,2021-12-08,90575.0,No,Engineering,111.93854680844194
+1049,John Miller,2021-07-20,-4964.0,False,legal,52.8
+1050,John Garcia,2023-11-23,52699.0,N,HR,87.11904776055758
+1051,  Frank Smith  ,2018-12-18,97892.0,False,  Engineering  ,78.5
+1052,Charlie Garcia,2018-06-17,94441.0,No,engineering,58.0
+1053,ALICE GARCIA,04/05/2022,123371.0,,Customer Support,
+1054,  Quinn Garcia  ,2019-12-09,51756.0,Y,Customer Support,82.7
+1055,Eve Jackson,06/29/2016,108540.0,Y,engineering,68.33358331556366
+1056,Kelly Johnson,04/08/2021,88117.0,True,Engineering,136.84127132163562
+1057,Alice Smith,2016-06-29,85454.0,False,hr,69.0
+1058,charlie lopez,2024-08-19,88873.0,Yes,  Sales  ,57.7
+1059,grace taylor,01/15/2022,51033.0,True,Legal,65.6
+1060,Kelly Rodriguez,2017-01-01,,True,Customer Support,53.5
+1061,PAUL THOMAS,2021-05-05,61717.0,Yes,Customer Support,
+1062,Jane Gonzalez,2017-10-17,83129.0,N,Sales,71.9
+1063,frank johnson,07/31/2023,57391.0,No,Legal,78.4
+1064,John Hernandez,,88390.0,N,marketing,62.9
+1065,  Ivy Gonzalez  ,2015-10-27,72731.0,yes,IT,74.0
+1066,Kelly Garcia,2024-04-18,51228.0,No,IT,86.8
+1067,Rose Lopez,2024-05-23,83235.0,Yes,customer support,59.0
+1068,Liam Hernandez,2017-07-25,104093.0,,Finance,76.89314399920403
+1069,Noah Gonzalez,2022-01-24,46944.0,True,Engineering,93.2
+1070,Rose Jones,2017.04.14,88566.0,yes,  Engineering  ,81.8
+33,Henry Thomas,2020-06-28,78102.0,N,Sales,69.2
+1072,liam moore,2015-03-28,81247.0,No,Sales,77.1
+1073,  Liam Anderson  ,2017.12.19,91264.0,True,Legal,73.1
+1074,Grace Miller,2022-06-23,111241.0,No,  HR  ,75.5
+1075,rose thomas,2022-10-31,72703.0,Yes,HR,63.3
+1076,Kelly Anderson,11/03/2019,50329.0,Yes,  Engineering  ,5.530209411825949
+1077,mila miller,2023-07-27,142181.0,,IT,50.5
+1078,Quinn Brown,2015-02-02,49166.0,No,  Legal  ,61.8
+1079,John Lopez,2015-02-07,96219.0,No,Sales,78.2508138705665
+83,Eve Thomas,2017.09.01,91200.0,No,Marketing,60.5
+1081,henry jackson,04/11/2019,56362.0,True,IT,90.6
+1082,Olivia Rodriguez,2022-12-16,71996.0,False,Finance,96.5
+1083,frank martin,2020-07-09,59211.0,No,Customer Support,65.8
+1084,Olivia Taylor,2015-12-19,107729.0,No,  Sales  ,98.2
+1085,John Martinez,2015-03-27,89082.0,No,legal,58.8
+1086,Alice Martin,2015-06-20,68132.0,,hr,73.3
+1087,Sam Gonzalez,07/18/2015,111528.0,,Marketing,95.6
+1088,LIAM MILLER,2022-02-21,,,Sales,67.9
+1089,ALICE MOORE,2022-12-16,123988.0,No,it,81.0
+1090,Olivia Gonzalez,2019-11-28,143766.0,False,IT,83.6
+1091,  Rose Taylor  ,2020-06-23,104887.0,yes,HR,65.5
+1092,Ivy Thomas,09/06/2017,89475.0,yes,Finance,56.8
+1093,Noah Johnson,2021-07-18,53006.0,True,Customer Support,69.4
+1094,JOHN TAYLOR,2024.08.02,73070.0,Y,legal,79.5
+1095,Olivia Lopez,2018-03-08,138262.0,No,Marketing,95.9
+1096,Henry Anderson,2017-02-19,5000000.0,N,Finance,84.6
+1097,  Frank Martinez  ,2024-10-02,130251.0,No,  Finance  ,55.7
+1098,Eve Smith,2017-05-15,95409.0,False,marketing,79.5
+1099,GRACE HERNANDEZ,,59504.0,False,customer support,95.0
+22,Henry Smith,2021-04-28,68892.0,Y,  IT  ,56.6
+1101,Quinn Jones,2023-11-04,131126.0,False,Customer Support,69.9
+1102,Quinn Jackson,2015-11-17,115976.0,False,sales,87.8
+1103,GRACE JONES,2021-07-02,116563.0,,Marketing,53.5
+1104,Eve Lopez,2016-11-25,101642.0,No,it,76.5
+1105,Noah Davis,2015-11-25,55959.0,True,hr,85.9
+1106,Henry Rodriguez,04/16/2020,137009.0,False,Marketing,69.9
+1107,Eve Gonzalez,2016-10-05,116942.0,Yes,Finance,97.0
+1108,Noah Smith,,93565.0,False,Customer Support,59.6
+1109,Kelly Johnson,2022-08-17,63136.0,True,Customer Support,99.0
+1110,Quinn Rodriguez,2024-05-14,63323.0,yes,legal,65.5
+1111,Paul Moore,2021.09.12,123099.0,yes,engineering,77.1
+1112,liam lopez,2020-01-07,99277.0,Yes,HR,52.8
+1113,Liam Moore,2021.03.07,63425.0,No,Legal,75.2
+1114,Noah Martinez,2023-03-20,140939.0,,HR,68.8
+1115,Sam Smith,2016-09-24,97202.0,N,Sales,75.4
+1116,Sam Garcia,2021-03-10,55358.0,False,  Customer Support  ,65.6
+1117,Frank Lopez,2019-11-11,62844.0,False,HR,
+1118,Jack Martin,,93695.0,Y,  IT  ,66.8
+1119,Mila Thomas,,64840.0,,HR,55.2
+1120,SAM MARTINEZ,2015-09-10,86360.0,True,Sales,91.0
+1121,Olivia Martinez,2022.09.07,95142.0,False,marketing,78.0
+1122,ivy moore,2024-12-16,126132.0,Y,sales,91.8
+1123,GRACE TAYLOR,01/29/2022,124340.0,False,Sales,79.3
+1124,Sam Jones,2023-09-07,110350.0,False,  Legal  ,59.3
+1125,Bob Davis,2020-09-02,92012.0,False,IT,55.4
+1126,Ivy Jackson,2024-11-11,106376.0,No,legal,90.3
+1127,Paul Lopez,2017-12-09,129062.0,Yes,Sales,98.0
+1128,OLIVIA BROWN,10/03/2015,112235.0,No,Legal,71.6
+1129,Quinn Lopez,2018-01-16,107375.0,No,IT,67.3
+1130,Mila Garcia,03/01/2024,120878.0,Y,Marketing,72.8
+15,Charlie Johnson,2015-12-04,101980.0,True,Legal,63.9
+1132,Sam Lopez,2019-03-26,117953.0,N,Finance,68.3
+1133,Henry Martinez,2019-08-06,87203.0,No,Marketing,54.1
+1134,Mila Smith,2019-11-08,140646.0,,Sales,98.5
+1135,Charlie Rodriguez,09/28/2019,77163.0,No,Sales,83.1
+1136,Jack Taylor,2023-07-31,121362.0,N,customer support,83.2
+1137,MILA MARTINEZ,,110403.0,No,Marketing,90.1
+1138,Frank Moore,05/04/2023,84593.0,Y,IT,61.7
+1139,  Quinn Jackson  ,2024-08-15,130813.0,No,  IT  ,68.5
+1140,  Mila Smith  ,2015-08-14,,Y,Marketing,123.23235665890888
+45,rose davis,09/12/2024,103016.0,Yes,Engineering,56.5
+1142,Charlie Wilson,,56132.0,True,Marketing,64.1
+1143,Paul Thomas,2018-10-04,114582.0,No,IT,66.7
+1144,Jack Rodriguez,2015-05-17,51601.0,yes,Finance,24.20116278271579
+1145,Liam Martinez,,99058.0,Yes,Customer Support,77.4
+1146,Mila Moore,2015-10-12,57527.0,No,  Marketing  ,88.3
+1147,Kelly Hernandez,2024.01.28,88590.0,No,Sales,80.4
+1148,Rose Martinez,2023-02-12,83049.0,No,it,94.6
+1149,ROSE HERNANDEZ,2019-01-04,53081.0,yes,Engineering,53.4
+1150,Alice Thomas,01/05/2018,79350.0,False,Marketing,73.7
+1151,  Quinn Johnson  ,2024-07-04,86267.0,,HR,83.5
+1152,HENRY DAVIS,02/14/2023,75307.0,Yes,Engineering,77.2
+1153,Mila Hernandez,2024-01-03,84791.0,Y,marketing,98.5
+1154,Quinn Rodriguez,2024-06-19,54135.0,No,Finance,94.4
+1155,Liam Jackson,01/22/2023,100324.0,,sales,56.6
+1156,Liam Taylor,10/12/2021,46705.0,yes,Marketing,90.5
+1157,Liam Brown,2021-05-27,61617.0,No,engineering,57.2
+1158,Grace Thomas,2019-03-26,78877.0,True,sales,84.1
+1159,charlie jackson,2020-08-28,126502.0,yes,Sales,54.0
+1160,Kelly Garcia,12/09/2016,60795.0,Y,sales,61.5
+1161,Paul Taylor,2023-05-22,130382.0,N,HR,94.7
+1162,Noah Anderson,2024.02.25,149285.0,Yes,Legal,88.8
+1163,Alice Thomas,2021-11-30,96561.0,No,hr,56.4
+1164,Noah Martinez,2017-03-28,,True,HR,94.8
+1165,Bob Miller,2015-07-01,54774.0,N,IT,73.5
+1166,Ivy Miller,,120846.0,Yes,IT,98.0
+5,Charlie Brown,2015.08.06,142880.0,yes,IT,50.9
+1168,grace brown,2023.09.07,77886.0,Y,Legal,57.6
+1169,JOHN WILLIAMS,2016-10-22,62414.0,,finance,84.3
+1170,Grace Gonzalez,2016-07-19,50241.0,Y,HR,85.7
+1171,Eve Lopez,2022-08-13,149639.0,yes,  HR  ,86.6
+1172,Jane Jones,2020-01-02,71077.0,N,HR,66.2
+1173,Rose Martinez,2015-02-09,109160.0,,hr,84.2
+1174,alice garcia,2016-11-09,56735.0,No,Legal,76.9
+1175,Bob Garcia,2018-09-07,94231.0,No,Finance,84.8
+1176,HENRY HERNANDEZ,2023-03-27,68130.0,Yes,Marketing,
+1177,  Mila Martin  ,invalid_date,84529.0,False,  HR  ,53.1
+1178,John Taylor,2023.10.02,72267.0,,Engineering,52.1
+1179,Liam Lopez,2020-09-07,-3246.0,Y,Customer Support,60.2
+1180,Ivy Jackson,2020.09.13,81606.0,Y,Marketing,71.9
+1181,Quinn Moore,2023-05-15,121146.0,,IT,61.3
+1182,CHARLIE TAYLOR,2024-11-04,135028.0,yes,Legal,69.8
+1183,henry miller,2022-08-15,45359.0,,engineering,83.3
+1184,Liam Lopez,,100852.0,No,HR,84.6
+1185,Paul Taylor,2020-11-21,139306.0,False,it,89.3
+1186,Noah Johnson,2020-08-05,69053.0,True,Sales,73.8
+1187,John Brown,2017-05-29,67833.0,False,Legal,62.3
+1188,Noah Johnson,2020-05-13,46671.0,yes,Sales,54.9
+1189,Quinn Rodriguez,2024.03.27,145066.0,Y,HR,94.6
+1190,Noah Taylor,,103159.0,N,Engineering,68.9449391541437
+1191,Charlie Lopez,04/14/2020,,True,Legal,90.6
+1192,MILA DAVIS,,68675.0,Y,Sales,97.0
+1193,Charlie Anderson,2023-07-14,129493.0,No,Legal,55.3
+1194,Jane Wilson,2024-10-06,112619.0,Yes,Legal,57.0
+1195,mila moore,,119964.0,Y,IT,75.4
+1196,ALICE HERNANDEZ,2020-01-02,132389.0,True,IT,64.0
+1197,ivy thomas,2024-12-25,59522.0,,engineering,55.6
+1198,Eve Miller,2023-06-23,58103.0,No,HR,90.3
+1199,  Eve Thomas  ,2017.07.24,-2315.0,N,Sales,52.6
+1200,Liam Garcia,2021-09-20,129453.0,yes,HR,114.9157705249651
+1201,Eve Garcia,2019.10.23,91992.0,Yes,Sales,66.8
+1202,grace martinez,2018-01-17,128563.0,N,  Finance  ,58.7
+1203,olivia lopez,2018-04-18,74373.0,False,Engineering,90.3
+1204,Alice Smith,2022-10-13,121358.0,N,IT,93.6
+1205,Charlie Brown,2020-08-18,85697.0,Yes,Marketing,85.1
+1206,Frank Davis,2022-09-23,106468.0,No,Legal,56.0
+1207,Eve Martin,2015-11-15,54237.0,,  Engineering  ,58.8
+1208,  Henry Rodriguez  ,2017-01-26,111327.0,No,finance,61.5
+1209,FRANK RODRIGUEZ,10/01/2015,85979.0,No,Engineering,90.3
+1210,Sam Martinez,2021-04-24,53990.0,Yes,IT,59.1
+1211,Liam Taylor,2019-10-04,-723.0,False,IT,62.3
+1212,IVY BROWN,2021-12-06,138746.0,N,Marketing,57.8
+1213,John Garcia,2023-03-14,122391.0,N,marketing,64.1
+1214,GRACE DAVIS,2024-08-16,54408.0,N,Finance,94.5
+1215,Quinn Lopez,2017-09-24,94614.0,True,Finance,80.6
+1216,Eve Wilson,2021-08-13,90050.0,True,  Marketing  ,57.9
+1217,Ivy Anderson,2016-12-01,141310.0,Yes,legal,91.8
+1218,Alice Davis,02/02/2016,105286.0,False,IT,69.7
+1219,Olivia Johnson,2024-06-21,140726.0,True,Customer Support,59.5
+1220,mila johnson,2015-02-22,95947.0,yes,engineering,63.1
+99,Grace Williams,2016-10-29,54044.0,No,hr,98.3
+1222,Jane Williams,2020-01-04,51836.0,No,Finance,92.8
+1223,Charlie Jackson,2023-04-19,92461.0,No,HR,61.2
+1224,Sam Smith,2022-03-17,74005.0,Y,Marketing,135.60561436471932
+1225,Kelly Taylor,2016.01.02,63603.0,N,customer support,
+1226,Paul Garcia,2023.06.23,69577.0,,Engineering,85.9
+1227,Jane Moore,,49903.0,Y,HR,71.6
+1228,Bob Anderson,2016-08-17,93924.0,yes,Legal,93.3
+66,henry brown,2017-09-02,47459.0,Y,Legal,81.1
+1230,Frank Williams,2017-09-06,127245.0,N,IT,90.35893819290818
+1231,LIAM GARCIA,2023-05-22,127547.0,No,Customer Support,91.2
+1232,Noah Miller,2019-07-04,117107.0,,marketing,86.7
+1233,Mila Wilson,2016-11-24,114832.0,N,it,93.0
+1234,Charlie Lopez,2020-01-20,90846.0,N,it,
+1235,Ivy Garcia,2022-06-20,133682.0,True,Sales,79.6
+1236,Charlie Martin,2022-03-13,137343.0,Y,hr,74.8
+1237,Rose Davis,2023-02-12,78595.0,,Engineering,54.7
+1238,HENRY RODRIGUEZ,2020-10-26,64074.0,Y,  Sales  ,107.47712912982
+1239,Frank Martinez,06/18/2017,82669.0,No,Finance,89.3
+1240,CHARLIE MOORE,2016-05-29,110906.0,Yes,HR,16.424756268634834
+1241,JOHN WILLIAMS,2017-10-08,5000000.0,False,  Sales  ,71.5
+1242,OLIVIA WILSON,2015-08-14,117403.0,True,HR,
+1243,Kelly Davis,,144780.0,True,Sales,55.9
+1244,rose hernandez,2021-08-15,94744.0,No,Legal,70.1
+1245,Bob Martin,02/02/2015,112620.0,Y,IT,80.0
+1246,  Frank Brown  ,2015-06-01,129198.0,Y,legal,51.5
+1247,KELLY MARTINEZ,2023-09-03,81227.0,No,IT,65.2
+1248,sam davis,2023-01-10,115528.0,,Sales,98.6
+1249,Frank Garcia,2015-03-23,98953.0,Yes,Finance,81.9
+1250,Kelly Lopez,2019-04-18,95303.0,N,Finance,69.2
+1251,John Martin,,121365.0,Y,  Sales  ,66.3
+1252,eve rodriguez,2020-01-25,141358.0,Yes,marketing,91.8
+1253,Grace Johnson,01/08/2024,99223.0,yes,Sales,58.9
+1254,Paul Miller,2015-04-28,53982.0,,legal,57.8
+1255,Alice Gonzalez,2015-12-18,96003.0,,Legal,71.8
+1256,  Ivy Jones  ,2017-04-21,115397.0,yes,Legal,87.5
+1257,  Eve Johnson  ,,49623.0,False,engineering,70.7
+1258,Grace Thomas,2020-12-27,142907.0,yes,marketing,47.57921087194554
+1259,John Jones,2020-11-02,70148.0,True,finance,141.06507053459725
+1260,Grace Miller,,,N,customer support,66.1
+1261,Eve Jackson,2024-07-23,134827.0,,IT,63.0
+1262,Sam Rodriguez,07/30/2015,119646.0,Yes,Engineering,54.9
+1263,  Noah Brown  ,2017-05-04,67100.0,,Customer Support,67.2
+1264,HENRY WILSON,2021-02-18,5000000.0,Yes,  HR  ,50.3
+1265,Paul Thomas,2020-09-24,95949.0,False,hr,83.1
+1266,  Charlie Lopez  ,2016-04-03,110619.0,yes,HR,17.432702867477733
+1267,Charlie Wilson,2022-09-19,102675.0,False,Finance,83.1
+1268,Eve Lopez,invalid_date,72833.0,N,marketing,70.1
+1269,Charlie Brown,2024-02-28,91207.0,,Legal,85.6
+1270,frank wilson,2020-11-02,64569.0,yes,Sales,102.99494464624671
+1271,SAM JOHNSON,04/17/2024,94697.0,True,Sales,71.7
+1272,Ivy Johnson,2015-05-25,126086.0,No,  Customer Support  ,50.3
+1273,eve moore,2023.03.06,-2346.0,No,IT,61.2
+1274,Bob Davis,2023.08.03,53694.0,yes,Sales,
+1275,Jane Moore,03/23/2017,137644.0,No,finance,55.5
+1276,Frank Jackson,2019-10-23,,No,HR,70.9
+1277,Rose Jones,2023-11-08,147931.0,True,  Finance  ,84.4
+1278,Jane Moore,2022-03-06,89737.0,No,finance,53.2
+1279,FRANK MARTIN,2019.03.27,56179.0,N,Customer Support,73.2
+1280,mila brown,2024.06.21,147096.0,Yes,HR,59.2
+1281,Ivy Smith,09/21/2015,88664.0,yes,Engineering,96.9
+19,Alice Brown,06/06/2017,64260.0,yes,Sales,62.1
+1283,  Eve Brown  ,2016-08-12,113864.0,yes,Marketing,79.7
+1284,Noah Thomas,04/18/2024,45867.0,False,Customer Support,73.3
+1285,Quinn Williams,2024-06-19,67979.0,True,Sales,79.7
+1286,Bob Smith,2017-12-06,64188.0,Yes,Finance,81.9
+1287,Mila Lopez,2017-10-26,119007.0,yes,IT,87.3
+1288,Rose Martinez,2016-10-05,74063.0,Y,Engineering,69.3
+1289,Rose Brown,2016-04-21,110510.0,No,Marketing,92.3
+1290,SAM MILLER,2023-02-04,53062.0,,Sales,98.4
+1291,Alice Thomas,2023-11-23,,,HR,64.7
+1292,  Jack Smith  ,12/20/2020,94286.0,True,finance,145.94561051890196
+1293,Jack Smith,2018-12-25,97442.0,True,sales,87.6
+1294,Bob Martin,2017-02-04,102645.0,Y,Finance,86.5
+1295,Jack Anderson,2023-05-29,49048.0,True,Marketing,77.6
+1296,Rose Martin,2018-02-27,52313.0,No,Finance,74.1
+1297,charlie moore,2019-11-17,104479.0,True,Engineering,86.2
+1298,  Sam Rodriguez  ,2018-07-29,58534.0,False,Finance,71.9
+1299,ROSE MILLER,2016-12-18,128747.0,Yes,Marketing,64.7
+1300,Alice Smith,2022-05-24,131930.0,Yes,it,97.6
+1301,Henry Jones,2016-10-02,129456.0,N,it,68.33662881750038
+1302,Jack Johnson,2016.12.24,46986.0,No,  Marketing  ,60.6
+1303,Sam Moore,02/18/2016,5000000.0,False,Legal,66.2
+1304,Kelly Gonzalez,,56497.0,Y,Customer Support,66.7
+1305,Olivia Davis,2023-05-25,89892.0,Yes,Sales,71.0
+1306,Ivy Hernandez,2015.08.02,148229.0,,Finance,89.7
+1307,henry lopez,05/18/2017,-3374.0,,HR,71.1
+1308,PAUL GARCIA,2017.03.04,106017.0,False,Sales,80.6
+1309,Jane Gonzalez,2019-04-23,78572.0,No,Legal,94.1
+1310,  Charlie Anderson  ,05/21/2020,56077.0,False,marketing,54.1
+1311,Olivia Martin,09/17/2015,55288.0,Yes,IT,122.13077169293011
+1312,Eve Wilson,2024-10-19,5000000.0,No,hr,77.7
+1313,Mila Wilson,2018.10.19,98120.0,True,HR,59.3
+1314,Grace Miller,,102301.0,Y,Finance,85.6
+7,bob martin,,74973.0,,HR,64.5
+1316,Frank Jones,2017-10-04,90282.0,True,IT,107.87528231123295
+1317,  Mila Thomas  ,2020-02-06,,N,Marketing,96.3
+1318,Liam Martin,2024-08-25,83065.0,False,finance,52.0
+1319,Mila Martin,2021-07-05,101081.0,Y,it,76.6
+1320,bob miller,2021-09-06,,,sales,56.4
+1321,LIAM GONZALEZ,2024-04-18,63509.0,,  Marketing  ,58.6
+1322,Rose Lopez,09/02/2019,97635.0,Yes,Finance,74.8
+1323,Frank Moore,2016-02-23,106374.0,No,Legal,53.8
+1324,Paul Smith,2016.08.30,64544.0,N,finance,78.5
+1325,Henry Thomas,2016-01-14,60959.0,No,Marketing,70.6
+1326,Kelly Smith,2019-04-20,112706.0,Yes,Engineering,61.4
+1327,  Liam Wilson  ,2020-12-27,58220.0,No,Sales,98.3
+1328,Jane Hernandez,2015-05-02,5000000.0,No,HR,76.3
+1329,Sam Hernandez,2019-04-18,82949.0,Y,HR,76.7
+56,  Ivy Taylor  ,2024-09-05,127229.0,Yes,HR,92.8
+1331,Mila Anderson,2023-06-16,85719.0,No,it,67.6
+1332,JOHN THOMAS,2023-12-06,130501.0,Yes,IT,69.7
+1333,Olivia Martin,2022-08-20,62920.0,No,IT,86.6
+1334,John Martin,,61373.0,No,Sales,90.4
+1335,  Mila Hernandez  ,2021-07-03,55688.0,No,HR,76.1
+1336,  Jack Miller  ,,111521.0,True,Customer Support,127.86932455616692
+1337,Ivy Miller,2021-06-04,107868.0,,Marketing,90.1
+1338,Frank Taylor,2022-10-20,109027.0,Y,Legal,83.7
+1339,liam anderson,11/08/2021,46087.0,yes,engineering,76.4
+1340,Olivia Thomas,09/15/2019,49253.0,No,engineering,65.8
+1341,Charlie Jones,02/22/2022,147963.0,False,Engineering,84.3
+1342,Olivia Johnson,2021-10-19,145043.0,False,  Marketing  ,70.6
+1343,Grace Miller,2020.03.22,78530.0,N,IT,
+1344,Jane Hernandez,03/08/2022,74865.0,No,Marketing,54.4
+1345,Liam Brown,2020.05.25,96524.0,Yes,Customer Support,85.4
+1346,OLIVIA MOORE,2018-08-07,116288.0,No,it,92.0
+1347,Grace Anderson,,,N,sales,82.9
+1348,  John Jones  ,2019-01-11,94051.0,Y,HR,92.2
+1349,paul johnson,2018-02-22,121576.0,Yes,  Engineering  ,62.4
+1350,Kelly Moore,11/01/2020,80016.0,False,Legal,63.4
+1351,rose rodriguez,10/19/2020,122590.0,yes,customer support,88.3
+1352,JANE DAVIS,2016-01-29,57865.0,Yes,customer support,124.7007579586271
+1353,Eve Jackson,2017-06-26,5000000.0,True,Sales,70.4
+1354,Mila Thomas,2021-06-07,111041.0,No,customer support,50.5
+1355,Frank Miller,2022.04.22,88407.0,No,Legal,92.1
+1356,Henry Lopez,2018-10-21,65465.0,Yes,Legal,72.4
+1357,Grace Taylor,2019-07-11,54747.0,True,Finance,89.5
+1358,henry wilson,2021-02-10,113896.0,False,IT,61.1
+1359,Sam Wilson,2017-03-21,122532.0,True,IT,69.5
+1360,Frank Garcia,2016-08-22,82153.0,False,engineering,92.7
+1361,Liam Wilson,2019-08-20,63297.0,yes,it,58.6
+1362,olivia miller,2022-11-09,145010.0,False,Legal,92.2
+1363,Sam Jones,07/07/2018,5000000.0,False,Marketing,76.8
+1364,John Smith,2022-01-10,-738.0,N,sales,64.5
+1365,Alice Moore,2023-07-10,88967.0,Yes,HR,75.9
+1366,Eve Brown,2019-11-29,61975.0,yes,marketing,73.8
+1367,Henry Gonzalez,2022-05-30,88059.0,Yes,HR,79.6
+1368,Bob Anderson,2022-03-31,63334.0,Yes,IT,
+1369,  Noah Brown  ,2021.07.28,142261.0,Yes,Customer Support,80.0
+1370,Ivy Garcia,2023-06-01,45960.0,Yes,HR,87.9
+1371,Grace Davis,2019-04-24,87686.0,N,Finance,63.7
+1372,Noah Jones,2018-12-05,103030.0,Y,IT,72.3
+1373,Frank Williams,2023-06-02,47738.0,yes,Sales,79.4
+1374,Bob Thomas,2023-05-20,116933.0,Y,Legal,45.98833081832991
+1375,jane brown,2021-04-15,64193.0,yes,finance,70.7
+1376,Ivy Garcia,2015-04-14,83245.0,No,sales,58.3
+1377,Quinn Davis,2021-04-23,115661.0,,IT,50.2
+1378,PAUL WILSON,2018-04-10,144442.0,True,Engineering,70.4
+1379,john jones,2015.02.27,88151.0,Y,IT,62.3
+1380,NOAH HERNANDEZ,,-4309.0,N,Finance,75.6
+1381,Eve Taylor,,-1432.0,N,HR,65.0
+1382,Noah Rodriguez,2017-07-19,146491.0,Y,Finance,94.2
+1383,John Hernandez,2019-08-14,86849.0,True,Sales,56.5
+1384,grace anderson,,64887.0,No,Legal,64.1
+1385,Eve Jackson,2017-05-05,78106.0,Y,Finance,50.4
+1386,Henry Wilson,2017-11-19,103231.0,yes,customer support,57.7
+1387,Noah Johnson,,122737.0,yes,IT,77.7
+1388,Henry Thomas,2020-10-17,65729.0,yes,HR,62.6
+1389,Jack Gonzalez,2018-04-26,75438.0,No,Finance,67.8
+1390,Jane Hernandez,01/25/2021,92004.0,Y,HR,72.4
+1391,eve jackson,2021-12-31,,Yes,Sales,73.7
+1392,Ivy Lopez,2021-07-28,114662.0,N,Sales,58.4
+1393,Henry Garcia,2021-03-26,114174.0,Yes,Legal,81.3
+1394,JOHN LOPEZ,12/20/2018,71395.0,False,Marketing,55.1
+1395,Henry Thomas,2018-07-09,128678.0,No,HR,56.8
+1396,Henry Lopez,2021-12-30,87270.0,,  Customer Support  ,66.5
+1397,Bob Lopez,2021-07-02,64787.0,Yes,Sales,81.6360131609098
+1398,Quinn Miller,2020-07-21,44809.0,No,Marketing,95.3
+1399,Paul Taylor,01/13/2015,113827.0,yes,  HR  ,66.5
+1400,FRANK LOPEZ,2023-11-20,108184.0,No,Legal,95.8
+1401,Grace Lopez,09/23/2024,119116.0,,Legal,72.6
+1402,Charlie Martinez,02/21/2024,130462.0,,  HR  ,72.2
+1403,Eve Wilson,2019-08-07,79996.0,,HR,73.7
+1404,Kelly Hernandez,2022-06-29,140643.0,N,IT,64.6
+1405,Frank Smith,2015-12-08,98901.0,yes,Finance,68.7
+1406,sam moore,03/27/2022,88892.0,No,Engineering,85.9
+1407,Quinn Wilson,2020-10-02,121136.0,False,Engineering,52.6
+1408,Frank Davis,2018-12-18,57654.0,,Engineering,85.1
+1409,Frank Brown,2021-05-16,75238.0,yes,Marketing,
+1410,  Noah Brown  ,2017-03-14,131627.0,,hr,76.0
+1411,NOAH ANDERSON,,69673.0,False,Legal,50.9
+1412,  Olivia Garcia  ,2016-06-14,148845.0,False,Legal,71.8
+1413,Mila Johnson,2015-07-27,124347.0,No,sales,62.9
+1414,Quinn Johnson,09/15/2015,146566.0,,customer support,
+1415,Grace Anderson,2018-12-07,94172.0,True,HR,57.4
+1416,Alice Thomas,07/05/2022,148345.0,Y,Marketing,66.9
+1417,Grace Johnson,2015-03-19,147632.0,False,Finance,65.1
+1418,Ivy Jones,2024-12-28,120518.0,N,Sales,59.7
+1419,Eve Moore,2021-12-20,74260.0,yes,HR,89.7
+1420,Eve Jones,2024-05-23,122443.0,,Customer Support,50.6
+1421,  Quinn Smith  ,2020-01-19,94099.0,No,HR,95.9
+1422,Grace Martinez,2021.02.09,62716.0,True,Marketing,61.7
+1423,Kelly Williams,2019-06-04,107318.0,N,Finance,78.0
+1424,Mila Hernandez,2022-07-17,136063.0,,Finance,88.0
+1425,Frank Thomas,2022-04-26,135259.0,Yes,HR,75.0
+1426,Eve Taylor,2021.08.18,57389.0,No,  HR  ,65.8
+1427,Eve Miller,11/01/2018,133234.0,False,HR,136.38892052271572
+1428,Charlie Rodriguez,2021-10-05,128907.0,yes,HR,
+1429,Alice Jackson,2021-08-27,140963.0,No,IT,70.2
+1430,Mila Davis,,111103.0,Yes,hr,77.8
+1431,Rose Thomas,2015-06-05,131267.0,No,IT,
+1432,Kelly Davis,2020.03.18,81755.0,No,Marketing,65.9
+1433,EVE MARTINEZ,2022-03-04,93153.0,Y,Marketing,68.1
+1434,Kelly Rodriguez,2023-05-27,51452.0,No,IT,82.0
+1435,Olivia Taylor,2023-01-23,91621.0,True,Customer Support,85.8
+1436,Henry Rodriguez,2017-01-08,111294.0,Y,HR,62.3
+1437,Eve Martinez,2015-11-09,54019.0,Y,Legal,69.5
+1438,Frank Hernandez,2018-09-04,61277.0,N,Finance,72.5
+1439,JANE LOPEZ,2017-01-19,149848.0,No,Finance,86.1
+1440,noah smith,2024-12-01,114023.0,No,  Legal  ,88.9
+32,Ivy Jackson,2024-10-22,63142.0,No,Engineering,57.6
+1442,Liam Johnson,2020.05.23,69023.0,yes,Finance,71.66606376997217
+1443,OLIVIA DAVIS,2022-06-25,125705.0,True,IT,84.8
+1444,Charlie Anderson,,135220.0,Yes,Sales,95.5
+1445,Kelly Taylor,,99303.0,True,Finance,90.6
+1446,charlie garcia,2021.02.25,104320.0,N,Sales,90.8
+1447,Olivia Moore,2021-08-11,70666.0,,legal,93.7
+1448,frank garcia,2020-10-05,45474.0,N,Legal,72.0
+1449,Mila Martinez,2020-01-08,62460.0,N,sales,88.8
+1450,Eve Rodriguez,2017-10-24,147231.0,yes,Sales,77.9
+1451,Jack Lopez,2019-07-03,49558.0,True,IT,56.3
+1452,Noah Davis,2024-09-12,97175.0,yes,HR,78.3
+1453,Alice Smith,2024-11-24,58361.0,N,HR,67.7
+1454,Bob Hernandez,2023-04-25,48382.0,N,Sales,94.9
+1455,John Smith,07/30/2021,149687.0,False,Engineering,51.9
+1456,Rose Johnson,2017-02-14,56477.0,No,Customer Support,89.6
+1457,Charlie Moore,2016-05-11,86235.0,True,  Customer Support  ,82.8
+1458,Frank Brown,2019-08-13,115703.0,No,HR,54.9
+1459,Ivy Smith,,128636.0,N,Engineering,
+1460,Kelly Miller,invalid_date,53324.0,True,Marketing,57.5
+1461,Bob Gonzalez,2016-06-05,118528.0,No,legal,89.1
+1462,bob johnson,2020-10-12,105108.0,False,IT,66.9
+1463,Eve Anderson,2018-06-10,98262.0,No,Sales,90.2
+1464,Alice Martinez,02/02/2016,,yes,Sales,67.8
+1465,Jane Wilson,11/23/2016,133868.0,False,IT,91.0
+1466,Ivy Wilson,2016.12.29,76192.0,No,HR,68.2
+68,sam jones,2023-04-24,70033.0,N,  Sales  ,92.3
+1468,Ivy Hernandez,2020-07-29,106023.0,yes,Legal,78.0
+1469,Quinn Anderson,2017-05-05,148804.0,N,HR,52.2
+1470,Ivy Williams,2021-04-22,71777.0,,engineering,70.6
+1471,  Kelly Williams  ,01/21/2020,54686.0,False,engineering,93.8
+1472,Jane Wilson,2017-09-20,126445.0,N,  Legal  ,80.6
+1473,Alice Thomas,05/24/2016,77920.0,,  Engineering  ,77.2
+1474,Rose Johnson,2016-02-18,118905.0,False,Customer Support,93.8
+1475,Ivy Martinez,2019-09-04,109837.0,No,Marketing,98.5
+1476,eve hernandez,01/11/2018,-174.0,N,customer support,90.2066302755992
+1477,Noah Wilson,2020-03-26,74076.0,N,Finance,77.4
+1478,grace anderson,03/25/2016,115065.0,Yes,Marketing,140.45821431362674
+1479,Noah Jackson,2015-05-15,56270.0,N,legal,72.1
+91,Charlie Brown,2019-08-31,78915.0,,Engineering,55.7
+1481,Paul Brown,2017-06-25,76725.0,No,Sales,79.5
+1482,Rose Lopez,2015-02-05,136790.0,,finance,74.3
+92,Jane Anderson,,64224.0,False,IT,89.3
+1484,sam thomas,2020-10-08,68761.0,Y,finance,87.1
+1485,Olivia Hernandez,2017-05-28,76459.0,True,Marketing,72.5
+1486,  Eve Anderson  ,2021-12-09,50688.0,No,IT,71.0
+1487,John Miller,2015-12-31,137557.0,False,IT,74.0
+1488,Ivy Moore,2024-10-30,108278.0,Yes,Customer Support,57.3
+1489,Sam Moore,2021-06-09,80112.0,True,Legal,138.20790183364437
+1490,Jack Gonzalez,2018.03.18,106226.0,yes,HR,57.7
+1491,Rose Williams,2016.01.10,106254.0,True,sales,96.6
+1492,Kelly Smith,,93077.0,No,Customer Support,84.9
+1493,Frank Garcia,12/16/2016,130240.0,,legal,92.5
+1494,Grace Taylor,09/09/2018,80451.0,yes,Finance,89.8
+1495,Charlie Garcia,2016-07-16,122685.0,yes,Legal,75.3
+1496,sam lopez,2016-12-01,103377.0,yes,Finance,70.5
+1497,CHARLIE JONES,2024-09-05,131547.0,False,engineering,97.6
+1498,jack martin,2022-05-07,124049.0,False,HR,83.5
+1499,Jack Rodriguez,2019-06-18,55602.0,No,Legal,88.7
+1500,Kelly Miller,2022-08-27,62372.0,Yes,IT,79.3
+1501,  Olivia Taylor  ,2017-12-20,116369.0,True,Finance,64.1
+1502,Alice Rodriguez,2024.01.26,5000000.0,True,  Engineering  ,50.3
+1503,Charlie Wilson,2023-04-22,145550.0,True,Finance,88.5
+1504,Quinn Miller,2023-11-11,116575.0,N,HR,97.5
+1505,Grace Taylor,08/17/2024,124695.0,True,HR,89.4
+1506,Rose Jackson,2019-07-27,-4755.0,N,Legal,
+1507,Bob Smith,02/16/2022,49501.0,True,marketing,80.3
+1508,Ivy Miller,08/06/2016,72670.0,N,Marketing,78.3
+1509,Quinn Davis,2017-02-18,92786.0,No,Sales,56.5
+1510,Jack Rodriguez,09/27/2016,143603.0,Y,Customer Support,57.6
+1511,Sam Smith,04/07/2019,85370.0,No,Marketing,79.2
+1512,  Jane Moore  ,2015-07-06,146234.0,yes,Sales,76.5
+1513,  Liam Anderson  ,2024-01-20,49799.0,False,Marketing,60.0
+1514,noah thomas,2023.03.09,127665.0,yes,Finance,56.7
+1515,Paul Miller,2015-01-03,75027.0,,Sales,91.6
+1516,Jack Smith,2021-05-17,65502.0,False,Finance,62.1
+1517,KELLY MILLER,10/13/2016,76598.0,No,  Sales  ,62.1
+1518,OLIVIA MARTIN,2018.08.15,138535.0,Yes,HR,84.1
+1519,Noah Rodriguez,2015.12.25,85885.0,No,engineering,82.9
+1520,eve johnson,2020-09-28,,,HR,84.5
+1521,SAM SMITH,2021.03.27,123757.0,False,Engineering,92.4
+1522,  Frank Garcia  ,2017-01-24,59619.0,False,Finance,51.5
+1523,Liam Miller,08/25/2023,119708.0,,IT,70.9
+1524,Olivia Thomas,2015.05.20,62606.0,False,Marketing,95.2
+1525,Jack Jones,2018.04.04,108414.0,False,IT,57.13672214814747
+1526,Noah Moore,2020-09-18,136498.0,Yes,Finance,78.6
+1527,Paul Taylor,2016-05-22,91622.0,,Sales,95.2
+1528,ROSE THOMAS,,125475.0,No,Marketing,60.1
+1529,Quinn Gonzalez,2023-02-15,,True,Customer Support,57.9
+1530,frank brown,invalid_date,134331.0,False,finance,89.5
+1531,John Rodriguez,2016-05-19,109819.0,True,customer support,92.2
+74,  Olivia Jackson  ,2019.06.03,132276.0,,HR,80.7
+1533,Henry Thomas,,105171.0,Y,Marketing,94.8
+1534,jack martin,invalid_date,146641.0,True,Engineering,57.0
+1535,jack jackson,2024-08-01,123441.0,False,Engineering,57.1
+1536,Kelly Williams,,55023.0,N,legal,58.2
+1537,Ivy Williams,2021-01-21,,No,Engineering,59.3
+1538,eve wilson,2018-03-11,53325.0,,Sales,82.8
+1539,Bob Martin,2020-08-16,117422.0,True,HR,91.2
+1540,Mila Brown,2015-04-14,91125.0,False,customer support,94.4
+1541,NOAH DAVIS,2017-11-11,87538.0,True,Marketing,61.3
+1542,John Miller,12/09/2017,53328.0,Y,hr,87.2
+1543,  Jane Gonzalez  ,2016-08-03,,No,HR,86.5
+1544,  Ivy Martin  ,2022-10-14,55434.0,yes,Finance,74.5
+1545,Olivia Davis,2021-05-18,92529.0,No,  HR  ,93.13908445752274
+98,Quinn Taylor,2020-09-28,57798.0,,Sales,56.0
+89,Paul Smith,2022.10.22,105760.0,False,Engineering,64.7
+1548,Liam Garcia,2016-09-27,58309.0,N,  Sales  ,83.2
+1549,Olivia Jones,2015-11-14,97624.0,Yes,Engineering,123.66723792052588
+95,Bob Moore,2023-12-07,78506.0,,Legal,92.1
+1551,Liam Garcia,2020-09-02,56243.0,Y,IT,86.5
+1552,Paul Martinez,02/23/2021,114027.0,No,IT,61.4
+1553,Noah Johnson,2015-09-17,93113.0,yes,Customer Support,67.1
+1554,john anderson,2015-04-20,58084.0,,IT,91.1
+1555,Kelly Miller,2018-10-05,,No,Legal,82.6
+1556,  Henry Williams  ,2024.10.18,58406.0,N,Engineering,80.4
+1557,Charlie Lopez,2023-01-13,45884.0,No,Marketing,68.5
+1558,  Liam Miller  ,2018-12-27,105543.0,,Finance,90.7
+1559,Henry Brown,2021-08-28,95679.0,No,it,92.4
+1560,Eve Hernandez,2016.09.15,82441.0,N,Engineering,70.2
+1561,Ivy Anderson,2018-10-21,59248.0,yes,hr,85.3
+1562,EVE JONES,08/13/2016,76742.0,True,Finance,70.9
+1563,  Bob Martinez  ,12/17/2017,45577.0,True,customer support,92.0
+1564,Grace Davis,2016-09-20,5000000.0,True,finance,59.4
+1565,PAUL MILLER,2020-08-28,,N,Legal,56.8
+1566,MILA LOPEZ,2015-03-26,102240.0,yes,marketing,98.1
+1567,Paul Martin,04/17/2022,122007.0,No,Customer Support,65.8
+1568,Rose Wilson,2016-04-23,102753.0,False,Engineering,96.2
+1569,Jack Jones,2023-04-09,47328.0,Yes,Engineering,
+1570,Henry Davis,2016-08-12,130474.0,No,Customer Support,79.8
+1571,BOB ANDERSON,2018.09.12,50560.0,,Customer Support,85.15994812152991
+1572,Alice Hernandez,2021-02-28,-58.0,No,sales,94.8
+1573,Mila Gonzalez,02/02/2017,93395.0,No,HR,75.3
+1574,Charlie Williams,2016-02-20,119966.0,No,Legal,77.4
+1575,Grace Smith,2020-09-16,147903.0,No,HR,76.0
+1576,John Hernandez,2024-11-15,109678.0,Yes,Marketing,
+1577,  Liam Taylor  ,2019-08-06,102497.0,True,Engineering,80.6
+1578,mila johnson,2015-07-02,51356.0,No,Finance,56.3
+1579,  Paul Wilson  ,2022-07-14,77415.0,No,HR,59.5
+1580,Mila Rodriguez,2018-07-18,72188.0,N,Marketing,79.6
+1581,Kelly Hernandez,2019.01.07,121755.0,,  Engineering  ,
+1582,Rose Hernandez,2022-12-03,79233.0,True,Engineering,71.4
+1583,Charlie Anderson,2020-11-23,94662.0,Y,Customer Support,88.4
+1584,Ivy Jones,2019.07.21,115215.0,Y,Finance,59.4
+1585,  Paul Rodriguez  ,02/15/2024,125362.0,No,Customer Support,66.1
+1586,Paul Anderson,10/08/2017,79934.0,No,HR,78.2
+1587,Henry Jackson,2024-10-01,91086.0,True,Marketing,84.2
+1588,Grace Garcia,2020-08-29,,Yes,finance,94.7
+1589,Kelly Thomas,2022-12-12,110426.0,yes,HR,98.1
+1590,Frank Thomas,2017-06-12,148920.0,,Finance,52.3
+1591,Noah Taylor,2024-11-07,146586.0,True,Finance,61.8
+90,Jane Smith,2015.12.07,54842.0,No,IT,62.1
+1593,John Thomas,2019.01.24,143187.0,False,Legal,62.4
+1594,Ivy Gonzalez,2019.11.13,55238.0,No,  Marketing  ,71.8
+1595,Mila Jackson,2017.04.10,70044.0,No,Engineering,96.7
+1596,  Jane Garcia  ,06/25/2020,110323.0,yes,HR,75.2
+1597,Jane Lopez,11/28/2021,45697.0,N,Customer Support,58.5
+1598,Sam Taylor,2016-02-21,111468.0,No,marketing,78.8
+1599,  Mila Gonzalez  ,,,True,Customer Support,97.8
+1600,NOAH MARTIN,2015-08-06,117055.0,Y,it,71.7
+1601,Liam Garcia,2023-09-25,146845.0,True,Sales,95.8
+1602,eve taylor,07/22/2024,107554.0,N,Legal,54.7
+1603,Noah Hernandez,2016.12.19,69383.0,yes,IT,67.3
+1604,Quinn Williams,2020-03-24,62394.0,Y,IT,90.1
+1605,bob wilson,2015.03.03,121843.0,No,HR,66.3
+1606,Rose Smith,02/03/2024,,yes,Customer Support,90.7
+1607,  Alice Jackson  ,2023.07.02,60235.0,N,Sales,91.7
+1608,Jane Wilson,2024-01-24,98212.0,N,engineering,126.53563358215322
+1609,Quinn Brown,2018-04-27,66274.0,True,it,54.1
+1610,Grace Davis,2016-02-24,81843.0,No,it,55.9
+7,Eve Wilson,2020-09-13,73733.0,yes,IT,75.2
+1612,Rose Moore,,52710.0,yes,  HR  ,61.5
+1613,Quinn Jones,2020-05-20,86503.0,,Engineering,73.4
+1614,CHARLIE MOORE,2017-08-26,96192.0,No,  HR  ,56.1
+1615,Frank Brown,2016-01-07,77496.0,True,sales,74.1
+1616,MILA JOHNSON,2015.11.27,72151.0,False,  Customer Support  ,82.3
+1617,JACK MARTINEZ,,49863.0,yes,legal,79.9
+1618,ALICE GARCIA,invalid_date,79495.0,No,Legal,91.5
+1619,Alice Martin,,52046.0,,Legal,58.9
+1620,kelly jackson,05/27/2022,65309.0,No,  Legal  ,86.0
+1621,Mila Taylor,2018-06-14,116173.0,False,Sales,53.5
+1622,quinn wilson,2016-05-05,131822.0,,Engineering,89.5
+1623,Jack Brown,11/29/2024,48337.0,N,Finance,96.0
+1624,Noah Hernandez,2019-01-19,68170.0,yes,Sales,70.3
+1625,kelly brown,2023.06.06,,Y,IT,58.8
+1626,Charlie Moore,2017-03-16,132176.0,No,IT,36.16279773504396
+1627,Eve Martinez,2020.08.11,138534.0,Y,Legal,97.3
+1628,Rose Thomas,2018-10-29,53844.0,True,  Sales  ,
+1629,Sam Thomas,2015-02-27,,No,Legal,92.9
+1630,SAM MOORE,2015-02-20,146421.0,False,Engineering,77.9
+1631,Eve Williams,11/18/2017,-4952.0,True,Customer Support,82.1
+1632,jane thomas,2015-12-03,-3857.0,Y,Legal,55.6
+1633,Sam Rodriguez,2019.10.07,93496.0,No,IT,51.8
+1634,Charlie Garcia,2015-05-02,113587.0,yes,  Marketing  ,93.2
+1635,Ivy Davis,07/11/2019,54675.0,No,HR,53.0
+1636,Jack Jones,2016-12-04,65025.0,,Finance,70.9
+1637,Quinn Garcia,05/24/2015,130036.0,yes,Marketing,99.87078498108237
+1638,Ivy Jackson,2016-03-20,97786.0,Yes,Finance,59.8
+1639,GRACE HERNANDEZ,,122872.0,N,IT,74.5
+1640,Quinn Brown,2024-06-28,72556.0,,Marketing,43.24263961394441
+1641,Olivia Martin,02/10/2020,142679.0,No,legal,
+1642,Olivia Jackson,2016-05-22,88614.0,Yes,Legal,90.1
+1643,HENRY MARTIN,07/17/2024,75549.0,Y,HR,58.9
+1644,Frank Davis,,126832.0,yes,Finance,68.3
+1645,Rose Hernandez,11/01/2024,105135.0,False,Sales,143.04294558239206
+1646,Jane Martinez,2020-12-06,134999.0,,Customer Support,82.5
+1647,Noah Johnson,05/28/2019,84293.0,No,Sales,76.2
+1648,Rose Martinez,2016.12.24,133644.0,No,engineering,64.1
+1649,Liam Jones,2020-11-14,88394.0,No,Engineering,97.3
+1650,Alice Moore,07/13/2018,63435.0,Y,  Legal  ,63.2
+1651,Jane Anderson,04/30/2020,113751.0,N,Customer Support,57.1
+1652,Jane Rodriguez,2024-03-01,59864.0,True,Legal,
+1653,Mila Davis,2020-06-01,120178.0,Yes,HR,73.8
+1654,henry miller,,70506.0,False,legal,94.5
+1655,Kelly Martin,2024-02-06,139586.0,True,legal,80.1
+1656,Henry Taylor,10/21/2020,55809.0,Y,Engineering,80.7
+1657,Jane Rodriguez,05/14/2019,104626.0,No,  HR  ,83.3
+1658,Sam Lopez,2020.02.17,104530.0,N,HR,82.6
+1659,Rose Garcia,2019-05-19,134351.0,Yes,Customer Support,94.0
+1660,Rose Rodriguez,2021-03-29,,False,engineering,61.0
+1661,LIAM DAVIS,2021-11-13,148925.0,Y,Marketing,72.0
+1662,Bob Moore,invalid_date,100561.0,No,Sales,76.2
+1663,Olivia Davis,2022-01-22,46732.0,Yes,finance,61.5
+1664,John Wilson,04/10/2019,117195.0,No,it,82.0
+1665,  Jane Taylor  ,,86972.0,No,HR,57.0
+1666,Rose Wilson,2021-05-25,101051.0,No,Customer Support,63.2
+1667,Eve Martinez,2022-08-29,119409.0,True,Sales,62.9
+1668,Ivy Jones,2022-07-08,78888.0,True,Engineering,
+1669,Liam Anderson,2017-12-03,149419.0,Y,  HR  ,86.2
+1670,Quinn Williams,2016-03-19,-1571.0,yes,Engineering,61.4
+1671,  Jack Martin  ,2015.11.03,81168.0,Yes,Legal,57.2
+1672,quinn anderson,2018-08-19,144858.0,Y,Legal,91.4
+1673,Rose Smith,invalid_date,147496.0,yes,HR,70.2
+1674,Grace Wilson,09/07/2019,75038.0,No,Finance,68.7
+1675,grace jackson,invalid_date,125777.0,Yes,Customer Support,80.4
+1676,Alice Lopez,2023.11.18,57180.0,Y,Marketing,56.7
+1677,IVY MILLER,2015-08-27,147977.0,False,it,59.3
+1678,Noah Davis,2021-07-23,139998.0,yes,Marketing,66.9
+1679,Frank Williams,2022-05-19,128694.0,Yes,HR,75.5
+1680,Henry Jackson,2017-06-05,63105.0,Y,legal,69.3
+1681,Paul Brown,2019-11-12,128714.0,No,Customer Support,73.7
+1682,ROSE THOMAS,2024.05.08,103479.0,No,  IT  ,68.1
+1683,Paul Garcia,2021-02-14,59993.0,False,HR,101.69575499790065
+1684,Jane Anderson,2018-03-17,123277.0,Y,Finance,51.9
+1685,Charlie Hernandez,2018.08.30,147553.0,No,IT,67.3
+1686,Frank Wilson,2018-12-11,145908.0,yes,  Engineering  ,86.4
+1687,IVY GONZALEZ,12/26/2018,,,Customer Support,76.3
+1688,Henry Jackson,2024-09-20,78375.0,,  Legal  ,66.3
+1689,Eve Williams,2023-03-23,141750.0,True,Legal,57.2
+1690,Rose Hernandez,10/22/2024,57446.0,N,  Sales  ,69.9
+1691,HENRY BROWN,2024-11-14,149080.0,No,Customer Support,73.5
+1692,Alice Taylor,2019-11-03,81721.0,True,HR,55.4
+1693,Ivy Moore,2022-04-28,115649.0,Yes,it,76.6
+1694,Frank Garcia,2024.12.23,102600.0,No,Customer Support,53.5
+1695,BOB MOORE,2022-12-01,140985.0,No,Finance,51.5
+1696,Charlie Taylor,2016-10-02,137552.0,No,hr,64.2
+1697,Charlie Martin,2020-01-04,112249.0,No,Marketing,61.9
+1698,GRACE WILSON,,48448.0,Y,IT,77.3
+1699,Jack Smith,2019-07-23,144200.0,False,IT,52.8
+1700,Olivia Thomas,,140335.0,No,IT,53.9
+1701,Jane Taylor,2023-08-24,107269.0,False,Finance,98.1
+1702,Olivia Brown,,132804.0,True,Marketing,79.8
+1703,Jack Brown,2020.05.28,55091.0,False,  IT  ,72.4
+1704,John Rodriguez,2019-07-13,143768.0,False,it,
+1705,JOHN THOMAS,08/07/2018,102735.0,False,engineering,94.6
+1706,BOB HERNANDEZ,2019-01-10,74005.0,No,sales,73.9
+1707,Bob Johnson,2015-08-02,48791.0,True,legal,64.2
+1708,Bob Garcia,2023-04-25,70787.0,yes,Customer Support,65.8
+1709,Olivia Taylor,2024-05-30,112288.0,Yes,Marketing,50.6
+1710,Liam Davis,2019-06-20,130829.0,,sales,66.4
+1711,Eve Miller,05/06/2022,148382.0,No,Legal,85.5
+1712,Frank Taylor,05/28/2018,5000000.0,No,Engineering,60.9
+1713,Sam Gonzalez,2022.04.26,5000000.0,No,marketing,148.77812967559356
+1714,  Jane Martin  ,2019-11-14,137470.0,Y,HR,73.0
+1715,Eve Gonzalez,2020-04-27,68895.0,False,IT,97.8
+1716,John Hernandez,2020.02.13,147389.0,yes,Legal,71.9
+1717,ROSE MILLER,05/13/2015,87129.0,Yes,Customer Support,83.2
+1718,John Anderson,2021-09-26,51379.0,N,Finance,129.93433953379335
+1719,Rose Rodriguez,02/06/2015,72307.0,N,Customer Support,90.1
+1720,Bob Hernandez,2023-05-23,-2604.0,No,HR,75.4
+1721,eve anderson,2022-12-09,75947.0,No,Sales,70.5
+1722,Jane Garcia,2021-11-29,,N,sales,60.4
+1723,John Martinez,01/19/2015,143554.0,True,Customer Support,73.3
+1724,jack lopez,2016-03-30,116601.0,N,  Finance  ,77.1
+1725,  Noah Gonzalez  ,2015.01.01,119378.0,Y,Engineering,68.9
+1726,Frank Williams,2022-02-18,79865.0,yes,Sales,61.4
+1727,Quinn Davis,2017-06-24,45910.0,No,  IT  ,74.6
+1728,Rose Brown,2018-03-29,130008.0,yes,HR,148.18480691977683
+1729,Henry Lopez,2020.06.12,83294.0,,Finance,95.7
+1730,Ivy Brown,2018-03-19,52017.0,Yes,it,65.2
+1731,Kelly Johnson,2024-05-13,84152.0,Yes,Marketing,94.9
+1732,sam martinez,2017-02-06,111930.0,No,Marketing,61.6
+1733,  Mila Jackson  ,2024-03-05,54857.0,Yes,  IT  ,101.53671874797973
+1734,Liam Smith,10/22/2021,5000000.0,True,Sales,95.1
+1735,Kelly Brown,2015-09-29,120599.0,,Engineering,124.65583110391847
+1736,olivia garcia,2016-11-02,-922.0,yes,HR,91.2
+1737,EVE RODRIGUEZ,2017-05-27,46820.0,No,Marketing,67.8
+13,olivia gonzalez,2021.10.14,52494.0,N,Customer Support,93.0
+1739,Eve Rodriguez,2015-05-25,144279.0,yes,Engineering,83.5
+1740,Jane Smith,2022.05.29,116068.0,Yes,hr,87.3
+1741,Ivy Jones,2015.06.05,59909.0,,Customer Support,82.2
+1742,alice taylor,2023-07-09,101233.0,False,Engineering,68.0
+1743,Olivia Williams,2017-04-25,46734.0,False,Legal,98.5
+1744,Mila Hernandez,2018-03-17,148613.0,N,Legal,93.7
+1745,jack moore,,140329.0,Y,legal,94.7
+1746,Jack Wilson,2016.11.15,128034.0,No,  Engineering  ,56.9
+1747,noah moore,2015-12-31,142825.0,False,Sales,59.3
+1748,henry smith,2020-11-22,53832.0,False,Sales,75.9
+1749,Jack Brown,2015-03-09,73992.0,N,  Engineering  ,58.1
+1750,liam jones,2017.07.12,86411.0,,Marketing,66.2
+1751,  John Taylor  ,2016-01-16,102775.0,No,HR,89.9
+1752,BOB MOORE,,,yes,Customer Support,98.8
+1753,Jane Martinez,07/30/2019,66480.0,No,Sales,70.0
+1754,Ivy Johnson,2021-05-15,67499.0,yes,  Finance  ,75.0
+1755,Mila Wilson,2023-01-04,116079.0,yes,Customer Support,86.4
+1756,Eve Davis,2020-04-08,,True,finance,129.3452784379282
+1757,Liam Smith,2022-06-01,55032.0,Yes,Legal,54.9
+1758,paul lopez,2022-08-12,136923.0,No,Marketing,95.6
+1759,Jack Martin,06/04/2015,125195.0,N,engineering,76.5
+1760,Sam Martin,,62719.0,N,Marketing,85.2
+1761,John Hernandez,,84955.0,True,legal,
+1762,Rose Moore,2022-04-17,58754.0,No,Legal,85.5
+1763,John Taylor,2023-02-25,50372.0,Y,Finance,57.5
+1764,Bob Hernandez,2020-04-06,147371.0,No,Finance,96.2
+1765,Henry Brown,2018-03-31,72430.0,False,HR,98.3
+1766,  Eve Lopez  ,2022-10-17,79305.0,False,Marketing,58.11754645938131
+1767,MILA WILSON,2017-12-04,77444.0,,Finance,95.8
+1768,eve rodriguez,2019-06-15,126223.0,Y,Engineering,50.987572667651925
+1769,Ivy Davis,2023-07-23,145200.0,yes,IT,56.8
+1770,Eve Taylor,2020-04-15,78291.0,N,IT,76.9
+1771,Paul Williams,2016-09-12,66706.0,False,HR,62.6
+1772,Jane Gonzalez,05/18/2018,131910.0,No,Engineering,89.8
+1773,Jane Gonzalez,2015-11-26,104532.0,N,Sales,91.8
+1774,Noah Moore,2021.01.19,122457.0,Y,hr,50.7
+1775,Olivia Gonzalez,2020-03-17,59132.0,No,IT,
+1776,Paul Taylor,2015-02-02,90896.0,yes,  Finance  ,78.2
+1777,  Jack Davis  ,2020-08-09,89494.0,No,Legal,64.8
+1778,Jack Thomas,2019-05-11,99393.0,yes,Customer Support,84.6
+1779,Frank Gonzalez,2017-07-12,145549.0,Y,Finance,58.7
+1780,Noah Rodriguez,2018-02-12,92164.0,True,IT,87.8
+1781,Noah Moore,2024-03-12,59078.0,,Marketing,64.4
+1782,Jane Thomas,2015-05-23,139355.0,No,Engineering,96.0
+1783,JANE LOPEZ,2015-10-16,54014.0,,Marketing,90.3
+1784,John Rodriguez,2018-11-27,136203.0,Yes,Legal,97.6
+1785,Eve Johnson,2021.04.10,47255.0,False,Finance,76.0
+1786,Quinn Rodriguez,2015-04-01,102378.0,yes,Sales,71.5
+1787,john davis,2020.11.23,52039.0,False,legal,52.9
+1788,Sam Miller,2022-05-18,71718.0,yes,  Marketing  ,54.6
+1789,ivy wilson,2020-05-04,131076.0,yes,Legal,98.3
+1790,John Garcia,2017-12-21,102700.0,False,Sales,65.6
+1791,Jack Lopez,2020-03-07,112853.0,yes,  Marketing  ,83.0
+1792,  Ivy Lopez  ,2015-11-27,52448.0,False,legal,55.2
+1793,BOB GARCIA,2016-03-28,55254.0,No,finance,97.9
+1794,Liam Anderson,2015.04.26,143544.0,No,  Engineering  ,69.8
+1795,Noah Martin,2019-03-12,97802.0,False,legal,64.8
+1796,Alice Taylor,01/26/2020,108476.0,N,Finance,80.8
+1797,NOAH JOHNSON,2024-03-21,5000000.0,False,HR,91.8
+1798,John Moore,,122124.0,No,customer support,98.1
+1799,Jane Lopez,2023-02-06,77493.0,False,Marketing,75.4
+1800,grace thomas,2024-02-05,116247.0,N,Customer Support,52.4
+1801,Eve Lopez,11/08/2015,59459.0,False,Customer Support,90.7
+1802,Liam Thomas,01/08/2020,-3329.0,yes,  IT  ,89.4
+1803,Paul Rodriguez,12/02/2017,132036.0,False,Finance,65.4
+1804,Paul Rodriguez,2021-11-03,110209.0,,Customer Support,
+1805,Noah Brown,2019-09-22,52735.0,Y,Finance,93.0
+1806,John Jones,2015-05-04,125767.0,True,legal,95.9
+1807,grace moore,2019-05-30,122306.0,Y,marketing,88.8
+1808,Rose Davis,2018-02-16,143650.0,N,sales,71.9
+1809,QUINN BROWN,invalid_date,61246.0,True,Customer Support,62.9
+1810,Henry Williams,2020.10.14,81578.0,False,engineering,55.1
+1811,  Olivia Johnson  ,2015-12-01,94329.0,False,Customer Support,95.0
+1812,John Thomas,2019-10-11,117098.0,Y,  HR  ,88.3
+1813,  Paul Johnson  ,2023.03.16,142116.0,Y,Marketing,66.0
+51,Frank Smith,06/27/2024,52233.0,Yes,Customer Support,90.7
+1815,ROSE ANDERSON,2019-02-07,-1050.0,,  Finance  ,84.6
+1816,Frank Hernandez,2018-10-08,60043.0,N,Finance,79.9
+1817,Henry Rodriguez,2021-04-02,72735.0,,Marketing,62.3
+1818,John Davis,2019.12.06,127592.0,False,hr,85.0
+1819,Henry Moore,11/24/2020,124566.0,yes,IT,85.7
+1820,SAM HERNANDEZ,2019-10-01,55760.0,Yes,sales,86.8
+1821,liam miller,2016-09-29,50054.0,No,HR,62.8
+1822,frank moore,2016-06-17,66684.0,N,Finance,88.9
+1823,Olivia Williams,2018-04-25,101883.0,No,Legal,52.0
+1824,Jack Davis,2020-05-28,132006.0,,Marketing,62.1
+1825,  Quinn Wilson  ,2018-05-22,103759.0,,HR,32.93225625690845
+1826,Ivy Wilson,2023-12-27,101022.0,No,customer support,84.5
+1827,Rose Smith,2017-11-14,84990.0,N,Engineering,90.5
+1828,Frank Moore,10/25/2016,102946.0,No,Engineering,65.0
+1829,Grace Jackson,2020-10-03,109943.0,False,Finance,62.2
+1830,MILA THOMAS,2022-12-03,125768.0,True,Marketing,93.4
+1831,Mila Martin,2017-10-18,106979.0,Yes,Legal,82.1
+1832,Paul Brown,2023-12-11,,N,Engineering,50.5
+1833,Frank Gonzalez,03/19/2018,57044.0,Yes,IT,87.9
+1834,Alice Brown,2023-07-19,72299.0,N,Legal,59.8
+1835,Sam Rodriguez,2023-04-12,51902.0,True,finance,83.7
+1836,Grace Taylor,2016.12.27,109166.0,,engineering,
+1837,Eve Davis,2021-02-09,62905.0,No,Customer Support,70.6
+1838,Olivia Lopez,2022-02-12,143452.0,,  Marketing  ,51.1
+1839,Henry Hernandez,2017-03-27,53775.0,N,Customer Support,66.4
+1840,jane smith,2024-05-18,49669.0,No,Finance,87.0
+1841,Quinn Rodriguez,2018-09-30,104329.0,No,engineering,59.6
+1842,Olivia Smith,12/28/2018,65650.0,,Engineering,76.2
+1843,Bob Johnson,2021.06.17,107808.0,yes,Finance,80.1
+1844,  Henry Davis  ,2023-08-01,144161.0,,Marketing,63.0
+1845,Henry Gonzalez,2018-11-05,64024.0,True,Engineering,74.1
+1846,Liam Lopez,2020.02.22,71402.0,Y,HR,59.3
+1847,Sam Thomas,2019-06-23,75166.0,No,Marketing,97.6
+1848,Noah Gonzalez,2016-10-01,129200.0,Y,  Marketing  ,54.6
+1849,LIAM MILLER,2019-06-15,144785.0,,Marketing,96.17556800701016
+1850,Noah Jones,,79795.0,,Engineering,89.7
+1851,Charlie Johnson,2021-03-26,80059.0,Y,sales,3.1130422092219057
+1852,KELLY MARTIN,07/08/2020,108969.0,,Legal,59.0
+1853,Alice Gonzalez,2021-05-19,45191.0,No,legal,86.1
+1854,Sam Martin,01/19/2023,75967.0,No,Legal,78.5
+1855,  Noah Smith  ,2019-05-26,83636.0,N,Finance,57.8
+1856,  Rose Anderson  ,2016-08-24,123331.0,True,Sales,65.4
+1857,Frank Smith,04/10/2023,5000000.0,No,hr,70.0
+1858,John Lopez,2017-12-22,132914.0,,Sales,65.0
+1859,Jane Jones,2021.05.12,76446.0,N,Customer Support,87.6
+1860,Bob Martinez,2021-06-11,125989.0,Yes,HR,52.32062963996762
+1861,John Wilson,2015-11-13,140160.0,No,Legal,102.73193018382409
+1862,JACK RODRIGUEZ,09/25/2021,96723.0,No,legal,
+1863,MILA BROWN,2024-03-09,54362.0,False,HR,82.0
+1864,paul martinez,2021-06-15,86496.0,True,Sales,86.2
+1865,Kelly Martinez,2024-04-22,121176.0,No,Sales,63.7
+1866,Mila Rodriguez,2022-12-05,87623.0,N,Finance,66.3
+1867,  Mila Jones  ,2016-03-19,104184.0,Y,Engineering,70.3
+1868,GRACE BROWN,04/06/2020,52790.0,N,Engineering,64.2
+1869,  Eve Wilson  ,04/10/2018,129443.0,Yes,Engineering,65.3
+1870,Sam Smith,2022.04.15,92652.0,yes,Legal,
+1871,  Frank Lopez  ,2023-09-14,134476.0,False,Engineering,55.1
+1872,Jane Thomas,2021-10-27,100370.0,yes,Sales,64.3
+1873,  Olivia Gonzalez  ,2021.10.05,62627.0,Yes,Marketing,70.1
+1874,Kelly Wilson,2022-03-27,48911.0,False,Legal,67.3
+1875,Grace Moore,2022-11-05,-4795.0,Yes,HR,53.9
+1876,Jack Taylor,2024-01-07,117137.0,True,marketing,137.26066814929897
+1877,  Eve Hernandez  ,2016-09-28,128086.0,yes,customer support,86.0
+1878,Ivy Miller,2020-02-18,86037.0,No,Legal,60.9
+1879,mila williams,2024.02.16,111683.0,,engineering,69.4
+1880,Henry Rodriguez,2017-11-27,131007.0,False,Marketing,73.8
+1881,frank martinez,2022-06-27,48641.0,Y,Finance,66.1
+1882,JOHN TAYLOR,2019-09-20,51939.0,,Engineering,57.5
+1883,EVE GARCIA,2020-05-27,147199.0,N,Legal,
+1884,Liam Moore,2016-10-18,136359.0,Yes,Legal,78.6
+1885,PAUL HERNANDEZ,03/21/2021,57067.0,yes,HR,61.7
+1886,john jackson,08/28/2023,124815.0,False,Marketing,95.3
+1887,Ivy Williams,2022-07-29,132659.0,Yes,Legal,73.6
+1888,HENRY MARTIN,2015-07-30,47868.0,N,engineering,86.3
+1889,Sam Anderson,2017-05-21,140486.0,No,Finance,81.7
+1890,Jack Martin,2023-03-09,147505.0,No,Legal,70.7
+1891,quinn davis,,137367.0,N,Sales,54.0
+1892,Grace Lopez,2019-01-19,59433.0,Yes,Finance,67.3
+1893,Kelly Jackson,,128337.0,Y,Finance,73.1
+1894,Mila Jones,09/18/2019,127268.0,Y,Engineering,69.3
+38,henry rodriguez,2017-07-30,141632.0,True,Sales,54.9
+1896,jane gonzalez,2017-02-24,134803.0,yes,Marketing,87.4
+1897,FRANK MARTIN,2021-02-07,64232.0,N,sales,57.4
+1898,Noah Lopez,2020-10-12,125808.0,True,HR,85.4
+1899,grace moore,01/03/2015,121690.0,False,Legal,61.8
+1900,Grace Rodriguez,2021-12-14,67550.0,No,HR,60.1
+1901,quinn rodriguez,2021-11-15,133572.0,No,finance,95.1
+1902,Jack Anderson,2024-08-28,87673.0,yes,Finance,89.0
+1903,noah anderson,2022-02-24,117909.0,Yes,Customer Support,58.7
+1904,olivia rodriguez,2019.03.29,5000000.0,Yes,Marketing,104.18750153741719
+1905,Frank Williams,08/16/2024,-1154.0,No,Legal,52.9
+1906,Olivia Jones,2015-10-04,111967.0,yes,Sales,60.3
+1907,Sam Jones,2017-11-04,143139.0,False,Marketing,98.8
+1908,HENRY DAVIS,08/01/2022,76679.0,False,Finance,65.7
+1909,Noah Lopez,2023-12-28,133135.0,N,Marketing,59.8
+1910,Quinn Davis,2016-01-23,80312.0,Yes,Sales,84.9
+1911,  Sam Jackson  ,,73711.0,No,Sales,69.1
+1912,Charlie Rodriguez,2018-12-16,62699.0,True,Engineering,91.9
+1913,Charlie Garcia,07/06/2024,-586.0,N,Customer Support,71.7
+1914,Paul Anderson,2018-02-04,49260.0,N,engineering,59.3
+1915,Grace Smith,2016-09-09,95591.0,False,Marketing,61.7
+1916,Noah Martin,2021-05-05,147778.0,True,Marketing,97.3
+1917,Bob Jones,2018-10-31,55936.0,Yes,Engineering,74.7
+1918,John Hernandez,2016-01-05,49155.0,True,HR,55.6
+58,  Mila Davis  ,05/05/2016,119403.0,yes,Engineering,98.7
+1920,Grace Johnson,2022-08-02,57054.0,No,customer support,71.6
+1921,kelly hernandez,07/22/2017,75781.0,No,Engineering,
+1922,Quinn Jackson,08/25/2015,58898.0,False,Marketing,54.7
+1923,Liam Rodriguez,2024-01-02,65771.0,Y,marketing,58.2
+1924,Alice Johnson,01/03/2021,-4091.0,Yes,legal,69.6
+1925,Ivy Brown,2021-05-27,97808.0,Y,engineering,52.8
+1926,noah smith,06/11/2019,-2674.0,,Customer Support,78.9
+1927,Bob Jones,11/25/2019,45991.0,No,Finance,94.0
+1928,Alice Moore,2021-07-13,68307.0,True,IT,52.5
+1929,frank thomas,,99967.0,yes,Engineering,50.3
+1930,Liam Wilson,2022.05.24,108439.0,True,HR,78.1
+1931,Ivy Thomas,02/07/2023,112055.0,yes,Sales,74.0
+1932,OLIVIA JONES,2019.01.07,141977.0,No,Legal,67.0
+1933,Quinn Martin,05/31/2016,141579.0,yes,hr,71.5
+1934,Frank Brown,2020-01-13,106880.0,No,Customer Support,83.4
+1935,Noah Brown,,123869.0,False,Sales,70.8
+1936,Kelly Moore,2021-08-19,87833.0,yes,Marketing,54.4
+1937,Olivia Miller,2017-10-08,104197.0,yes,Engineering,52.3
+1938,Jane Johnson,2018-09-03,142555.0,N,it,58.498598920778576
+1939,Jane Smith,2021.03.28,101148.0,Y,Sales,60.1
+1940,Jane Williams,2020-12-27,73657.0,,Customer Support,57.9863205649674
+1941,John Thomas,2024-12-16,98761.0,,IT,66.9
+1942,KELLY MILLER,2022-06-08,95301.0,yes,Legal,58.0
+1943,Sam Garcia,2015.02.13,61487.0,yes,Sales,75.5
+1944,  Henry Lopez  ,06/07/2023,-4483.0,yes,Engineering,94.4
+1945,Sam Williams,2018.06.30,146518.0,Yes,Legal,61.8
+1946,Paul Davis,2015-09-22,72955.0,yes,customer support,67.1
+1947,Eve Taylor,2023-11-18,123435.0,No,IT,79.2
+1948,GRACE ANDERSON,2024-05-09,,Y,hr,80.2
+1949,HENRY GARCIA,2016-08-18,72974.0,True,IT,143.87593382583623
+1950,Henry Jackson,2021-08-26,140200.0,No,Customer Support,68.2
+1951,IVY GONZALEZ,2020.11.17,128869.0,No,  Legal  ,83.7
+1952,Henry Williams,2015-07-05,56430.0,False,IT,80.8
+1953,Frank Anderson,2024-09-07,49631.0,False,Finance,79.6
+1954,Ivy Thomas,2016-11-09,70683.0,yes,finance,96.2
+1955,Kelly Lopez,06/01/2017,59780.0,Yes,HR,66.4
+1956,Jack Jackson,,80173.0,,Engineering,72.9
+1957,KELLY MOORE,2022.09.29,50314.0,N,Marketing,58.9
+1958,John Hernandez,2019-02-26,58699.0,No,Engineering,61.1
+1959,PAUL LOPEZ,2016-06-23,138078.0,,Legal,96.9
+1960,liam brown,2018-01-17,94571.0,False,Sales,135.32519096972823
+1961,  Alice Martin  ,06/03/2015,108026.0,True,customer support,67.8
+1962,paul martin,2016-03-11,78424.0,,marketing,50.1
+1963,Noah Gonzalez,2019-02-28,52546.0,yes,IT,77.1
+1964,charlie gonzalez,03/01/2023,138826.0,Y,Legal,61.9
+1965,Jack Davis,2015-08-18,147861.0,Yes,Sales,74.0
+1966,Olivia Rodriguez,2018-08-03,107694.0,Y,Marketing,74.2
+1967,Henry Hernandez,2020-03-22,129383.0,N,Legal,84.4
+1968,Rose Davis,2017-05-20,65197.0,,Legal,92.9
+1969,Sam Moore,2015-07-09,98179.0,,Legal,51.2
+1970,FRANK ANDERSON,2016-12-03,104076.0,No,Sales,98.4
+1971,Jack Thomas,08/15/2018,133493.0,yes,Customer Support,95.6
+1972,Frank Martinez,,64710.0,False,hr,89.1
+1973,Frank Johnson,2024-05-30,47538.0,True,IT,79.5
+1974,Grace Brown,2022-07-05,78649.0,,Legal,75.5
+1975,sam miller,2015-08-12,110139.0,No,HR,54.3
+76,FRANK WILLIAMS,2024.11.12,78139.0,yes,Sales,40.01774974822797
+1977,Henry Wilson,08/27/2021,95141.0,False,  IT  ,67.7
+1978,Jane Jackson,04/13/2024,66043.0,True,IT,85.2
+1979,Liam Martin,2020-03-15,81655.0,No,IT,68.6
+1980,Eve Miller,2021-10-02,145974.0,Yes,engineering,
+1981,Paul Brown,,82940.0,No,Legal,86.6
+1982,Charlie Williams,01/12/2015,79949.0,,Customer Support,95.0
+1983,HENRY TAYLOR,invalid_date,83004.0,N,Marketing,88.3
+1984,John Anderson,2016-01-28,57921.0,True,marketing,77.0
+1985,paul rodriguez,2021-05-25,66513.0,yes,HR,96.7
+1986,Grace Wilson,2018-06-27,49485.0,yes,Marketing,80.8
+1987,Sam Anderson,2022-02-08,98761.0,Yes,HR,72.4
+1988,Paul Lopez,2023-10-25,103559.0,False,Finance,72.4
+1989,Quinn Thomas,2023-08-04,99792.0,No,Engineering,83.1
+1990,  Frank Moore  ,2017-11-08,108712.0,Yes,Legal,114.66411078891197
+1991,Quinn Smith,2020-07-19,95800.0,True,Engineering,
+1992,Sam Hernandez,2022.03.26,103987.0,No,Engineering,113.8869440348761
+1993,Charlie Smith,04/24/2022,53696.0,True,IT,92.7
+1994,Paul Martinez,2016-07-27,94048.0,yes,Customer Support,51.5
+1995,John Miller,2019-07-07,97740.0,No,sales,76.4
+1996,SAM MARTIN,01/16/2018,64865.0,Yes,Legal,66.7
+1997,Kelly Moore,2016-04-24,96478.0,True,  Finance  ,83.1
+1998,Jane Martinez,2016-11-14,50746.0,No,finance,60.0
+1999,eve martinez,2016-10-07,147026.0,Yes,Engineering,16.625299709836984
+2000,Henry Davis,01/12/2017,-1919.0,No,Customer Support,97.0
+1,Charlie Garcia,2018-04-02,137660.0,yes,sales,0.414613242267714
+2,Kelly Miller,2020-12-21,112550.0,N,Sales,41.87063402028374
+3,Jane Lopez,2017-08-20,74174.0,,Legal,97.8
+4,  Alice Williams  ,2015-06-29,65706.0,N,Finance,95.1
+5,  Sam Lopez  ,2023-03-29,140484.0,N,Sales,96.8
+6,  Jack Martin  ,2022-04-01,76740.0,True,Marketing,66.7
+7,Mila Davis,2015-09-19,144428.0,yes,Sales,51.1
+8,Jack Jackson,2023-09-25,102842.0,False,IT,73.6
+9,Alice Taylor,2022-06-14,-2281.0,Yes,Engineering,59.2
+10,EVE GARCIA,2018.04.28,47827.0,,Marketing,58.3
+11,GRACE MOORE,2019-07-12,129506.0,No,Legal,66.7
+12,Alice Martin,2016-09-14,49819.0,False,finance,50.5
+13,Jack Smith,05/21/2020,114582.0,No,IT,74.0
+14,Charlie Williams,2024.10.23,70983.0,No,Legal,52.0
+15,Ivy Martinez,2023-01-25,,True,Sales,65.0
+16,Frank Johnson,2021-08-20,56183.0,False,Sales,56.7
+17,ivy taylor,02/24/2015,67189.0,Y,IT,95.7
+18,John Brown,2022-04-19,103912.0,True,Engineering,76.9
+19,Bob Martin,2019-08-02,94498.0,,Customer Support,57.2
+20,Eve Martinez,2016-12-17,65092.0,N,  Engineering  ,85.39398929954355
